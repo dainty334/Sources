@@ -111,7 +111,7 @@ If the learner presses the Back button on the Start-up Menu, the game will show 
 
 *Figure 4. Flowchart Part 1: Startup*
 
-A new learner will go to the Welcome screen. The Back button on this screen will return to the Start-up Menu. The learner will enter a nickname and choose a buddy, which may be Ana, Migo, or both. A valid nickname has 1 to 12 characters and uses only letters, numbers, and spaces. The learner cannot continue until the nickname is valid. The game will then save the profile and show the picture lessons. There will be seven lessons, and the last one will let the learner try one item without a timer. After the lessons, the learner will go to the Main Menu.
+A new learner will go to the Welcome screen. The Back button on this screen will return to the Start-up Menu. The learner will enter a nickname and choose a buddy, which may be Ana, Migo, or both. A valid nickname has 1 to 12 characters and uses only letters, numbers, and spaces. The learner cannot continue until the nickname is valid. The game will then save the profile and show the picture lessons. There will be eight lessons. One of them will show how to solve a missed item, and the last one will let the learner try one item without a timer. After the lessons, the learner will go to the Main Menu.
 
 ### Part 2: Main Menu
 
