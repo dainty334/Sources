@@ -36,3 +36,4 @@ Working notes for [[Chapter III - Draft]]. Rules: [[Chapter III - Portable Rules
 |---|---|
 | 2026-12-08 | First draft by the researcher's guide, with five flowcharts (`attachments/chapter-iii-flowchart-img01` to `img05`, drawn by `tools/build-flowcharts.py`). |
 | 2026-12-08 | Checked the flowcharts against the game code. Part 4 now shows that the Back button on the Paused card returns to Level Select. Word file: the v2 copy. |
+| 2026-12-19 | Part 1 now says How to Play has eight lessons ([[D-039 Worked Solution After a Miss]]). Part 4 now says a missing divisor or dividend shows only the multiplication in the worked solution. Word file: `LAMBERTO - CHAPTER 3 - TECHNICAL BACKGROUND (2026-12-19).docx`. |
