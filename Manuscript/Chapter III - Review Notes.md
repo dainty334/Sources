@@ -38,3 +38,4 @@ Working notes for [[Chapter III - Draft]]. Rules: [[Chapter III - Portable Rules
 | 2026-12-08 | Checked the flowcharts against the game code. Part 4 now shows that the Back button on the Paused card returns to Level Select. Word file: the v2 copy. |
 | 2026-12-19 | Part 1 now says How to Play has eight lessons ([[D-039 Worked Solution After a Miss]]). Part 4 now says a missing divisor or dividend shows only the multiplication in the worked solution. Word file: `LAMBERTO - CHAPTER 3 - TECHNICAL BACKGROUND (2026-12-19).docx`. |
 | 2026-12-19 | Open decision 5 settled: Chapter I objective 3 now names the trophies. Chapter III itself is unchanged. |
+| 2026-12-19 | Part 3 now says a Words level saves its trophies at once and shows them on a banner. Part 5 now says the Level End screen announces a new trophy on a banner, and Figure 8 reads "Show Level End and any new trophy". Word file: `LAMBERTO - CHAPTER 3 - TECHNICAL BACKGROUND (2026-12-19 v2).docx`. |
