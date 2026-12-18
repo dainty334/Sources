@@ -27,7 +27,7 @@ tags: [divirush, manuscript, outline, table-of-contents]
 
 ## Chapter I – Introduction
 
-Draft: [[Chapter 1 - Introduction (Revised Draft 2026-12-18)]] (revised; Word file `LAMBERTO - CHAPTER 1 - INTRODUCTION (2026-12-18).docx`) · Original: [[Chapter 1 - Introduction (Unrevised)]]
+Draft: [[Chapter 1 - Introduction (Revised Draft 2026-12-19)]] (revised; Word file `LAMBERTO - CHAPTER 1 - INTRODUCTION (2026-12-19).docx`) · Original: [[Chapter 1 - Introduction (Unrevised)]]
 
 - [x] [[Chapter 1 - Introduction (Unrevised)#Project Context|Project Context]]
 - [x] [[Chapter 1 - Introduction (Unrevised)#Purpose and Description of the Project|Purpose and Description of the Project]]
