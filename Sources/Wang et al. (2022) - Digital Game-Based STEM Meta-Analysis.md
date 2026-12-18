@@ -6,7 +6,7 @@ status: verified
 verified: 2026-11-22
 year: 2022
 url: "https://doi.org/10.1186/s40594-022-00344-0"
-cited_in: ["[[Chapter 1 - Introduction (Revised Draft)]]"]
+cited_in: ["[[Chapter 1 - Introduction (Revised Draft)]]", "[[Chapter II Draft 2026-11-30]]"]
 tags: [divirush, source, global, game-based-learning]
 ---
 
