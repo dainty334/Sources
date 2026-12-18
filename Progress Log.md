@@ -13,7 +13,7 @@ Newest entry first. Each entry records what was done, what was decided, and what
 
 - Chapter I specific objective 3 now names the 29 trophies for progress, accuracy, and practice among the game elements. New note [[Chapter 1 - Introduction (Revised Draft 2026-12-19)]] and Word file `Manuscript/LAMBERTO - CHAPTER 1 - INTRODUCTION (2026-12-19).docx`, a copy of the 2026-12-18 Word file with only this change.
 - Settled the open question on trophies in Chapter I ([[Open Questions]], [[Chapter III - Review Notes]]).
-- Not changed: Chapter II theme 3 lists the objective 3 game elements and still does not name the trophies.
+- Chapter II theme 3 now names the trophies too. They are compared with the badges that Plass et al. (2015) described, so they mark progress and do not decide a pass. New note [[Chapter II Draft 2026-12-19]] and Word file `Manuscript/LAMBERTO - CHAPTER 2 - REVIEW OF RELATED LITERATURE (2026-12-19).docx`, a copy of the 2026-12-18 Word file with only this change. No source was added.
 
 ## 2026-12-19 — Chapter III matched to the game again
 
