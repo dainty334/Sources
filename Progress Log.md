@@ -9,6 +9,12 @@ tags: [divirush, log]
 
 Newest entry first. Each entry records what was done, what was decided, and what is still open.
 
+## 2026-12-19 — Trophies in Chapter I objective 3
+
+- Chapter I specific objective 3 now names the 29 trophies for progress, accuracy, and practice among the game elements. New note [[Chapter 1 - Introduction (Revised Draft 2026-12-19)]] and Word file `Manuscript/LAMBERTO - CHAPTER 1 - INTRODUCTION (2026-12-19).docx`, a copy of the 2026-12-18 Word file with only this change.
+- Settled the open question on trophies in Chapter I ([[Open Questions]], [[Chapter III - Review Notes]]).
+- Not changed: Chapter II theme 3 lists the objective 3 game elements and still does not name the trophies.
+
 ## 2026-12-19 — Chapter III matched to the game again
 
 - [[Chapter III - Draft]] Part 1 now says How to Play has eight picture lessons, not seven ([[D-039 Worked Solution After a Miss]]). Part 4 now says a missing divisor or dividend shows only the multiplication in the worked solution, as [[Game Spec]] says.
