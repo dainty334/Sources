@@ -137,3 +137,5 @@ Drafts: [[Chapter 1 - Introduction (Revised Draft 2026-12-18)]] · [[Chapter II 
 4. **Adviser check.** Show the adviser the new Chapter II sentences on the worked solution and the Words levels. They link the worked solution to Mertens et al. (2022) and Van der Kleij et al. (2015). They state that no reviewed study tested Words levels.
 
 **Settled on 2026-12-19:** question 2 above, and Chapter III question 5 of 2026-12-08. Chapter I objective 3 now names the 29 trophies ([[Chapter 1 - Introduction (Revised Draft 2026-12-19)]]).
+
+**Added on 2026-12-19:** for question 4 above, also show the adviser the new Chapter II sentence on trophies in [[Chapter II Draft 2026-12-19]]. It compares the trophies with the badges that Plass et al. (2015) described.
