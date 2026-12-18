@@ -9,6 +9,12 @@ tags: [divirush, log]
 
 Newest entry first. Each entry records what was done, what was decided, and what is still open.
 
+## 2026-12-19 — Trophy banner and Words trophies in Chapter III
+
+- Checked every trophy statement in [[Chapter III - Draft]] against the game: 29 trophies, the three Words trophies, the Featured Trophy, and trophies saved after every play all match.
+- Added two points that were missing. Part 3 now says a Words level saves its trophies at once and shows them on a banner. Part 5 now says the Level End screen announces a new trophy on a banner. Figure 8 (`chapter-iii-flowchart-img05`) now reads "Show Level End and any new trophy"; the other four flowcharts are unchanged.
+- Built `Manuscript/LAMBERTO - CHAPTER 3 - TECHNICAL BACKGROUND (2026-12-19 v2).docx`.
+
 ## 2026-12-19 — Trophies in Chapter I objective 3
 
 - Chapter I specific objective 3 now names the 29 trophies for progress, accuracy, and practice among the game elements. New note [[Chapter 1 - Introduction (Revised Draft 2026-12-19)]] and Word file `Manuscript/LAMBERTO - CHAPTER 1 - INTRODUCTION (2026-12-19).docx`, a copy of the 2026-12-18 Word file with only this change.
