@@ -7,3 +7,6 @@
 
 # Tool dependencies (reinstall with: npm install --prefix tools)
 tools/node_modules/
+
+# Word lock files
+~$*

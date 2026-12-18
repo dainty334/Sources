@@ -27,7 +27,7 @@ tags: [divirush, manuscript, outline, table-of-contents]
 
 ## Chapter I – Introduction
 
-Draft: [[Chapter 1 - Introduction (Revised Draft)]] (revised, open placeholders) · Original: [[Chapter 1 - Introduction (Unrevised)]]
+Draft: [[Chapter 1 - Introduction (Revised Draft 2026-12-18)]] (revised; Word file `LAMBERTO - CHAPTER 1 - INTRODUCTION (2026-12-18).docx`) · Original: [[Chapter 1 - Introduction (Unrevised)]]
 
 - [x] [[Chapter 1 - Introduction (Unrevised)#Project Context|Project Context]]
 - [x] [[Chapter 1 - Introduction (Unrevised)#Purpose and Description of the Project|Purpose and Description of the Project]]
@@ -36,14 +36,18 @@ Draft: [[Chapter 1 - Introduction (Revised Draft)]] (revised, open placeholders)
 
 ## Chapter II – Review of Related Literature
 
-- [ ] Related Literature / Theoretical Background
-- [ ] Related Studies
+Draft: [[Chapter II Draft 2026-12-18]] (Word file `LAMBERTO - CHAPTER 2 - REVIEW OF RELATED LITERATURE (2026-12-18).docx`)
+
+- [x] Related Literature / Theoretical Background
+- [x] Related Studies
 
 ## Chapter III – Technical Background
 
-- [ ] Technicality of the project (explained in paragraph form)
-- [ ] Details of the technologies to be used
-- [ ] How the project will work
+- [x] Technicality of the project (explained in paragraph form)
+- [x] Details of the technologies to be used
+- [x] How the project will work
+
+Draft: [[Chapter III - Draft]]
 
 ## Chapter IV – Methodology
 

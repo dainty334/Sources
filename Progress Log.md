@@ -9,6 +9,91 @@ tags: [divirush, log]
 
 Newest entry first. Each entry records what was done, what was decided, and what is still open.
 
+## 2026-12-18 — Chapters I and II checked against the game and fixed
+
+- Checked `LAMBERTO - CHAPTER 1 - INTRODUCTION (2026-12-17).docx` and `LAMBERTO -CHAPTER 2-FINAL.docx` against [[Game Spec]], the game code, [[Guidelines - Writing Chapters 1-3]], [[Writing Rules]], [[Chapter II Writing Rules]], [[Chapter II RRL Submission Requirements]], grammar and citations.
+- Made fixed copies and saved them as new notes. Chapter I is [[Chapter 1 - Introduction (Revised Draft 2026-12-18)]], with the Word file `LAMBERTO - CHAPTER 1 - INTRODUCTION (2026-12-18).docx`. Chapter II is [[Chapter II Draft 2026-12-18]], with the Word file `LAMBERTO - CHAPTER 2 - REVIEW OF RELATED LITERATURE (2026-12-18).docx`. The Word copies keep the original formatting. Each note's callout lists its changes.
+- Chapter I: the BIBLIOGRAPHY is back (six sources), the MATATAG citation in Scope is back, Scope has Pause, platform, offline and time-frame bullets, the worked-solution text matches [[D-039 Worked Solution After a Miss]], and the long paragraphs and objectives are split.
+- Chapter II: five episodes instead of four ([[D-038 Division Words Episode]]), the worked solution in the theory, theme 4, the project comparison and the Synthesis, the Words levels in theme 3, the full Synthesis heading, and three wording fixes.
+- The Hit the Button source note now gives the Google Play URL that Chapter II cites, so `tools/check-vault.js` passes.
+- Word opens both copies: Chapter I has 15 pages and Chapter II has 20, the bibliography included.
+
+## 2026-12-17 — Division words questions planned
+
+- Saved the researcher's 15 division-words questions in [[Division Words Questions (Draft)]], checked them against the vault and wrote a beginner-friendly set of 5 Easy, 5 Medium and 5 Hard questions.
+- Decided [[D-036 Division Words Questions in Episode 1]]: one untimed Words Level of 5 questions at the start of each Episode 1 Difficulty. It opens with Level 1, passes at 4 of 5 with a tick, gives no Stars and is not counted in the Records or Trophies. Questions on remainders and word problems are dropped as out of scope.
+- Built the same day in the game repo: a green "Words" card before Level 1 on Episode 1's Level select, and a Words screen with wide answer buttons, no timer, and an end that shows "4 of 5 right" with a tick. Only the pass is saved (save layout version 5). 231 automatic tests pass, the APK was rebuilt, and screenshots 39–43 were added (07 now shows the Words card).
+- Updated [[Game Spec]], [[CONTEXT]] (new term Words Level), [[Chapter III - Draft]] Part 3 and its flowchart (`chapter-iii-flowchart-img03`), and made new dated Word files: `Manuscript/LAMBERTO - CHAPTER 1 - INTRODUCTION (2026-12-17).docx` (objective 3 and a Scope bullet) and `Manuscript/LAMBERTO - CHAPTER 3 - TECHNICAL BACKGROUND (2026-12-17).docx`.
+- Vinculum ([[D-037 Vinculum on Item Cards]]): item cards now draw long division (divisor, joined curve and bar, dividend under it, answer on top), with a Vinculum switch in Settings that is on for a new player. Built in the game with 239 passing tests, the APK rebuilt, and screenshots taken again plus 44 (Settings, Vinculum off) and 45 (the ÷ look). [[Game Spec]] and [[Chapter III - Draft]] (Settings sentence) updated, and the Chapter III Word file of this date built again.
+- Division Words Episode ([[D-038 Division Words Episode]]): the Words card left Level select. The Words Levels are now Episode 1, Division Words, with a Words select screen (Easy open, then Medium, then Hard), three new Trophies (Word Starter, Word Expert, Perfect Words; 29 in all) and a "Great job! Are you ready to solve divisions?" card after the third pass. Easy Facts, now shown as Episode 2, opens after all three Words Levels; an older save that played it keeps it open. The fact Episodes keep the numbers 1 to 4 inside the game and the save, shown as 2 to 5. Save layout version 6 keeps the best number right. 247 tests pass, the screenshots were taken again (new 42_words_select and 46_words_ready) and the APK was built again. Updated [[Game Spec]], [[CONTEXT]], [[Chapter III - Draft]] Part 3 with its flowchart, and both 2026-12-17 Word files.
+- Words screen follow-ups: a roomier layout (taller card, bigger division, answers lower down), and a "Next Level" or "Next Episode" button at the end of a passed Words Level. 250 tests pass; new screenshot 47_words_next_episode.
+- Bigger worked-solution card ([[D-039 Worked Solution After a Miss]], revision): the "How to solve it" card is as wide as the item card and fills the bubbles' space, with the title at the top, Next at the bottom, the long division drawing bigger, and the times-table lines under it on a pale blue strip. 268 tests pass; screenshots 48 and 49 retaken, new screenshot 52_how_to_play_solution.
+- Pause button ([[D-040 Pause Button in Levels]]): the Back button in every Level (Words Levels too) is now a Pause button, and Android Back pauses too. The Paused card has Resume, Restart, Levels and Settings with icons (new pause, restart and Levels icons; the icon sheet is now 20 frames); Settings shows the switches on the card. 267 tests pass; new screenshots 50_play_pause_settings and 51_words_paused; flowchart Part 4 updated.
+- Worked solution ([[D-039 Worked Solution After a Miss]]): after a wrong tap or a time-out, a "How to solve it" card shows the notebook steps (8 × 7 = 56, then 56 − 56 = 0 under the long division sign) until Next is tapped, with a Show solution switch in Settings and an eighth How to Play lesson. 260 tests pass; new screenshots 48_play_solution and 49_play_solution_text; flowchart Part 4 has the new step.
+- Open: try the Division Words Episode and the vinculum on a phone with Grade 4 learners; check the new Word files in Word, since the Chapter III file was built again from the note.
+
+## 2026-12-08 — Chapter III drafted
+
+- Saved the researcher's rules as [[Chapter III - Portable Rules and Creation Guide]] and wrote [[Chapter III - Draft]], [[Chapter III - References]] and [[Chapter III - Review Notes]].
+- Drew five flowcharts with `tools/build-flowcharts.py`. Each is in `attachments/` as a picture and as an editable `.drawio` file (`chapter-iii-flowchart-img01` to `img05`).
+- Built `Manuscript/LAMBERTO - CHAPTER 3 - TECHNICAL BACKGROUND (2026-12-08).docx` (15 pages). `tools/build-docx.js` now places pictures and has a `--chapter-iii` option.
+- Added the Welcome, Profile, Trophies and Settings screens to a dated copy of Chapter I, `Manuscript/LAMBERTO - CHAPTER 1 - INTRODUCTION (2026-12-08).docx`, and removed its blank last page.
+- Decided that the manuscript and the game follow each other: [[D-035 Manuscript and Game Follow Each Other]].
+- Checked the flowcharts against the game code and added the Back route of the Paused card to Part 4. The newest Word file is `Manuscript/LAMBERTO - CHAPTER 3 - TECHNICAL BACKGROUND (2026-12-08 v2).docx`.
+- Open: the points in [[Chapter III - Review Notes]]. Nothing is committed.
+
+## 2026-12-01 — Chapter II related projects replaced
+
+- Rewrote the Chapter II Word file in plain words: `Manuscript/LAMBERTO -CHAPTER 2- REVIEW OF RELATED LITERATURE (plain words).docx`, later saved by the researcher as `LAMBERTO -CHAPTER 2- REVIEW OF RELATED LITERATURE-.docx`.
+- At the researcher's request, replaced Times Tables Rock Stars, XtraMath and the Mathplus apps with three games whose concept and gameplay are close to DiviRush, each checked on its official page: [[Topmarks Online Ltd (n.d.) - Hit the Button]], [[Gamini (2026) - Division Crazy Maths Game]] and [[AICO Apps (2026) - Division Math Fun]].
+  - New file: `Manuscript/LAMBERTO -CHAPTER 2- REVIEW OF RELATED LITERATURE (new related projects).docx`. 32 sources (25 from 2021–2026, 7 older); De Las Peñas et al. (2023) left with the Mathplus apps. Body on pages 1–13, BIBLIOGRAPHY from page 14.
+  - Figures 1–3 are now the first official screenshot of each Google Play listing, downloaded with the researcher's approval and saved in `attachments/` (`topmarks-hit-the-button-img01.png`, `gamini-division-crazy-maths-game-img01.jpg`, `aico-apps-division-math-fun-img01.png`). The captions say what each shows: a Times Tables round, a title screen, and a division question with three answer choices. Body on pages 1–14, BIBLIOGRAPHY from page 15.
+  - Open: the Hit the Button and Crazy Maths screenshots are not division game screens; the vault's Chapter II note still has the old projects.
+
+## 2026-12-01 — Chapter II v6 in the sample chapter's layout
+
+- Read the vault and the latest draft, [[Chapter II Draft 2026-11-30]] (v5).
+- Wrote [[Chapter II Draft 2026-12-01]] (v6) in plain language, in the section layout of the sample chapter and LandGrand v4. The change is recorded as [[D-034 Chapter II Layout Like the Sample Chapter]].
+  - Changed from v5: there are no theme subheadings, Related Projects is its own section with three official screenshots (Figures 1–3), Table 1 is dropped, and effect-size numbers are replaced with plain words.
+  - Kept from v5: the same 33 sources and facts.
+- Built `Manuscript/Chapter II Draft 2026-12-01.docx` with Word, since `tools/build-docx.js` cannot place images. The format is D-005, with double spacing. The body runs from page 1 to page 13, and the BIBLIOGRAPHY from page 14 to page 19.
+- The screenshots are saved as `attachments/chapter-ii-draft-2026-12-01-img01–03`. They come from ttrockstars.com, home.xtramath.org (its sign-in screen only) and the Mathplus apps page. None of these sites states a reuse license.
+- Open: the researcher reviews v6. Nothing is committed.
+- Later the same day: brought the related notes in line with v6. The [[Chapter II RRL Checklist]] links to v6, [[Chapter II Writing Rules]] has a 2026-12-01 amendment for D-034, [[D-033 Chapter II Announcement and Writing Rules]] notes that D-034 replaces its point 4, [[Chapter II Source Matrix]] lists v6 under `cited_in`, and [[Open Questions]] has a 2026-12-01 section.
+- Checked that Chapter I and Chapter II connect through the four specific objectives, and fixed four gaps:
+  - [[Chapter 1 - Introduction (Revised Draft 2026-12-01)]]: objective 4 and step 6 now say that the correct answer shows after an incorrect answer too, as the built game does. Word file: `Manuscript/Chapter 1 - Introduction (Revised 2026-12-01).docx`.
+  - [[Game Spec]]: core loop step 5 now records the wrong-tap reveal.
+  - [[Chapter II Draft 2026-12-01 v2]] (v7): each theme names its objective, the adaptive design is linked to the second theme and the Synthesis, and the third theme covers the saved records, visuals and sounds. Word file: a copy of the v6 Word file with the same changes; body on pages 1–14, BIBLIOGRAPHY from page 15.
+  - Earlier versions stay unchanged. Nothing is committed.
+- Filled the missing Chapter I information with the researcher's answers in [[Chapter 1 - Introduction (Revised Draft 2026-12-01 v2)]] (Word file `Manuscript/Chapter 1 - Introduction (Revised 2026-12-01 v2).docx`):
+  - Survey on August 11, 2026, continued in September 2026; parents of Grade 4–6 learners at a PTA meeting and teachers, all of whom agreed to answer.
+  - The researcher's September 2026 observation and the Grade 4 Mathematics teacher's statement are the local evidence for Problem 1. [[D-006 Survey Evidence for Division]] is settled.
+  - Problem 4 now claims only that printed worksheets cannot mark answers as they are written, because no evidence on feedback timing exists yet.
+  - Scope: Android 10 or later.
+  - Open: evidence for Problem 4; "picked at random" left out of the selection method (confirmed by the researcher); [[Chapter II Draft 2026-12-01 v2]] still says Android 10 to 14 in its Synthesis.
+
+## 2026-11-30 (Chapter II submission requirements and draft v5)
+
+### Done
+
+- Saved the class announcement on Chapter II word for word as [[Chapter II RRL Submission Requirements]].
+- Added a working checklist with a 20-row source tracker, theme headings and synthesis prompts as [[Chapter II RRL Checklist]].
+- Wrote [[Chapter II Draft 2026-11-30]] (v5) from v4 by the announcement and [[Chapter II Writing Rules]]:
+  - **Themes:** four, one per specific objective, each with a comparison paragraph on similarities, differences and gaps.
+  - **Synthesis:** a closing section before the bibliography.
+  - **Sources:** 33 in all, 23 of them from 2021–2026. Nine older studies were replaced with opened 2021–2026 studies (rows 40–48 of [[Chapter II Source Matrix]]), and Wells (n.d.) was dropped.
+- Exported v5 to Word: the body fills pages 1–15, and the bibliography starts on page 15.
+
+### Decided
+
+- [[D-033 Chapter II Announcement and Writing Rules]]: the announcement wins where it differs, on source years, themes and the synthesis heading. At least 30 sources and the BIBLIOGRAPHY heading stay. Recorded as the 2026-11-30 amendment in [[Chapter II Writing Rules]].
+
+### Open
+
+- Confirm the new headings and the seven older sources with the adviser ([[Open Questions]], Chapter II – 2026-11-30).
+- Six new sources were read at abstract level only.
+- The due date was not in the announcement, so it is TBD.
+
 ## 2026-11-24 (Trophy pages, Records tiles and picture lessons)
 
 ### Done
