@@ -47,9 +47,17 @@ New notes also carry `type`: `draft`, `final`, `spec`, `decision`, `source`, `lo
 - **Decisions and conflicts:** `Decisions/`. Check for an `open` decision before relying on a contested fact, and raise it with the user. Record each new decision from `Templates/Decision.md` with the next free ID.
 - **Citations:** `Sources/`. Cite only sources with a `verified` note; create one from `Templates/Source.md` first. For a chapter with many sources, one `type: source-matrix` note (one table row per source, each row with its DOI or URL) can stand in for separate notes, as [[Chapter II Source Matrix]] does.
 
+## The manuscript and the game follow each other
+
+Every screen, feature, number and rule must be the same in the manuscript, in [[Game Spec]] and in the game ([[D-035 Manuscript and Game Follow Each Other]]).
+
+- **When the game changes:** update [[Game Spec]] and every chapter that describes the changed part, flowcharts included.
+- **When the manuscript changes:** update [[Game Spec]] and the game to match.
+- **When they differ:** tell the researcher what differs and ask which one is right before changing either.
+
 ## Writing manuscript sections
 
-1. Follow the section order in [[Manuscript Outline - BSIT (Table of Contents)]] and [[Guidelines - Writing Chapters 1-3]], and write every section by [[Writing Rules]]. Chapter II also follows [[Chapter II Writing Rules]] (2015–2026 sources, 30+ sources, 10+ pages). A note's `source_years` frontmatter sets the year range the vault check enforces.
+1. Follow the section order in [[Manuscript Outline - BSIT (Table of Contents)]] and [[Guidelines - Writing Chapters 1-3]], and write every section by [[Writing Rules]]. Chapter II also follows [[Chapter II Writing Rules]] (2015–2026 sources, 30+ sources, 10+ pages). Chapter III follows [[Chapter III - Portable Rules and Creation Guide]]. A note's `source_years` frontmatter sets the year range the vault check enforces.
 2. New chapter notes start from `Templates/Manuscript Section.md` and go in `Manuscript/`.
 3. When a section is drafted, tick its box in the outline and link it there.
 4. When revising an `unrevised` note, resolve each bracketed adviser comment, then set `status: revised`.

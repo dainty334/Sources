@@ -12,7 +12,7 @@ The words the game, its code and the manuscript use for how DiviRush is organise
 ## Language
 
 **Episode**:
-A set of division facts grouped by divisor (for example, ÷6, ÷7, ÷8, ÷9), chosen first from the Episode select screen. DiviRush has four Episodes.
+A part of the game chosen first from the Episode select screen. DiviRush has five Episodes: Episode 1, Division Words, teaches the words of division in three Words Levels, and Episodes 2 to 5 are sets of division facts grouped by divisor (for example, ÷6, ÷7, ÷8, ÷9) ([[D-038 Division Words Episode]]).
 _Avoid_: chapter, world, topic, pack
 
 **Difficulty**:
@@ -22,6 +22,10 @@ _Avoid_: stage, mode
 **Level**:
 One playable round inside a Difficulty. Each Difficulty has five Levels.
 _Avoid_: round, stage
+
+**Words Level**:
+One of the three rounds of Episode 1, Division Words (Words Easy, Words Medium, Words Hard): 5 untimed questions on the words of division, passed with 4 right ([[D-036 Division Words Questions in Episode 1]], [[D-038 Division Words Episode]]). It is not one of the 60 Levels and gives no Stars.
+_Avoid_: vocabulary quiz, Level 0, warm-up
 
 **Star**:
 The level-end rating for correct answers out of 10: one Star for 8, two for 9, three for 10. At least one Star means the Level is passed.

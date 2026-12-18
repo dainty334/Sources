@@ -46,7 +46,7 @@ Raised on 2026-11-22 as a game revision, after a review of the game code. Terms 
 | Restart | Plays the same Level again from item 1, with the items shuffled again. Nothing from the stopped play is saved. |
 | Levels | Goes back to Level select without saving the stopped play, the same as the Back button. |
 
-There is still no Pause button; the card shows only when the app leaves the screen.
+There is still no Pause button; the card shows only when the app leaves the screen. *(Changed by [[D-040 Pause Button in Levels]] on 2026-12-17: a Pause button now takes the Back button's place in every Level, and the card has a fourth button, Settings, with an icon on each button.)*
 
 **Working values (changeable without a new decision):** the card's words ("Paused", "Resume", "Restart", "Levels") and colours (green, yellow, white, as on the Level end screen); the feedback pause between items also stops while the app is away.
 
