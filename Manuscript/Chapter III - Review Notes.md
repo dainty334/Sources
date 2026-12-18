@@ -28,7 +28,7 @@ Working notes for [[Chapter III - Draft]]. Rules: [[Chapter III - Portable Rules
 2. **Computer details.** The exact Core i5 model and the kind of storage (solid-state or hard disk) are not recorded.
 3. **User-device targets.** No phone or tablet test is recorded, so the list stays a list of targets. The game file can be installed from Android 7.0, while the manuscript targets Android 10 or later.
 4. **Figure numbers.** Figures 4 to 8 continue from Chapter II. Check them when the manuscript is assembled.
-5. **Trophies in Chapter I.** Specific objective 3 lists the game elements but not the trophies. The wording was left unchanged.
+5. ~~**Trophies in Chapter I.**~~ Settled 2026-12-19: specific objective 3 now names the 29 trophies ([[Chapter 1 - Introduction (Revised Draft 2026-12-19)]]).
 
 ## Revision history
 
@@ -37,3 +37,4 @@ Working notes for [[Chapter III - Draft]]. Rules: [[Chapter III - Portable Rules
 | 2026-12-08 | First draft by the researcher's guide, with five flowcharts (`attachments/chapter-iii-flowchart-img01` to `img05`, drawn by `tools/build-flowcharts.py`). |
 | 2026-12-08 | Checked the flowcharts against the game code. Part 4 now shows that the Back button on the Paused card returns to Level Select. Word file: the v2 copy. |
 | 2026-12-19 | Part 1 now says How to Play has eight lessons ([[D-039 Worked Solution After a Miss]]). Part 4 now says a missing divisor or dividend shows only the multiplication in the worked solution. Word file: `LAMBERTO - CHAPTER 3 - TECHNICAL BACKGROUND (2026-12-19).docx`. |
+| 2026-12-19 | Open decision 5 settled: Chapter I objective 3 now names the trophies. Chapter III itself is unchanged. |

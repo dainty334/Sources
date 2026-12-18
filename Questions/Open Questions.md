@@ -136,3 +136,4 @@ Drafts: [[Chapter 1 - Introduction (Revised Draft 2026-12-18)]] · [[Chapter II 
 3. **Undated source.** The MATATAG Mathematics curriculum guide is still cited as (Department of Education, n.d.). Replace it if a dated version is found.
 4. **Adviser check.** Show the adviser the new Chapter II sentences on the worked solution and the Words levels. They link the worked solution to Mertens et al. (2022) and Van der Kleij et al. (2015). They state that no reviewed study tested Words levels.
 
+**Settled on 2026-12-19:** question 2 above, and Chapter III question 5 of 2026-12-08. Chapter I objective 3 now names the 29 trophies ([[Chapter 1 - Introduction (Revised Draft 2026-12-19)]]).
