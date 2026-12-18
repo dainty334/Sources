@@ -83,6 +83,25 @@ The researcher changed two rules after reviewing the first drafts. These replace
 - **Related Projects:** three projects only.
 - **Sections:** follow [[Manuscript Outline - BSIT (Table of Contents)]] exactly: CHAPTER II, REVIEW OF RELATED LITERATURE, Related Literature / Theoretical Background, Related Studies, BIBLIOGRAPHY. No subsection headings. Theories, objectives, related projects and the summary run as paragraphs inside the two sections, linked by transition sentences. This replaces the heading list in Part D.
 
+## Amendment 2026-11-30
+
+The class announcement in [[Chapter II RRL Submission Requirements]] led to [[D-033 Chapter II Announcement and Writing Rules]]. From [[Chapter II Draft 2026-11-30]] on, these replace the matching rules above:
+
+- **Source years:** mostly 2021–2026. A source from 2015–2020 is used only as a foundational theory, a landmark review or a significant earlier study, and the text names it as such.
+- **Related Studies:** grouped in themes, one per Chapter I specific objective. Each theme compares the studies: similarities, differences and gaps.
+- **Headings:** a subheading for each theme and for Related Projects, and a "Synthesis of the Reviewed Literature and Studies" section just before the bibliography. This replaces the "Sections" rule of the 2026-11-22 amendment. The synthesis replaces the Synopsis: it integrates the major findings, names the gaps, and explains how the literature supports and directs the study.
+- **Unchanged:** at least 30 sources, 10–15 Word pages, 1–2 sentences per cited source, three related projects, and the BIBLIOGRAPHY heading.
+
+## Amendment 2026-12-01
+
+[[D-034 Chapter II Layout Like the Sample Chapter]] sets the layout from [[Chapter II Draft 2026-12-01]] on. It replaces the "Headings" rule of the 2026-11-30 amendment:
+
+- **Order:** CHAPTER II / REVIEW OF RELATED LITERATURE with a short introduction; Related Literature / Theoretical Background; Related Studies; Related Projects; Synthesis of the Reviewed Literature and Studies; BIBLIOGRAPHY on a new page.
+- **Related Studies:** the four themes run as paragraph groups ("Under the first theme...") with no theme subheadings. A comparison paragraph follows each theme.
+- **Related Projects:** its own section. Each app has a bold italic subheading, an official screenshot in line with the text, a centered caption ("Figure N. ..."), and then its description. The section ends with a comparison paragraph. Table 1 is not used.
+- **Language:** plain words instead of effect-size symbols such as d, g and r.
+- **Unchanged:** the source rules of the 2026-11-30 amendment, at least 30 sources, 10–15 Word pages, and 1–2 sentences per cited source.
+
 ## Saving rules for Chapter II
 
 - Never delete or overwrite an existing note; save a new version with the date in its name. [[Open Questions]] is added to, not replaced.
