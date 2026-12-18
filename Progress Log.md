@@ -9,6 +9,11 @@ tags: [divirush, log]
 
 Newest entry first. Each entry records what was done, what was decided, and what is still open.
 
+## 2026-12-19 — Chapter III matched to the game again
+
+- [[Chapter III - Draft]] Part 1 now says How to Play has eight picture lessons, not seven ([[D-039 Worked Solution After a Miss]]). Part 4 now says a missing divisor or dividend shows only the multiplication in the worked solution, as [[Game Spec]] says.
+- Built `Manuscript/LAMBERTO - CHAPTER 3 - TECHNICAL BACKGROUND (2026-12-19).docx` with `tools/build-docx.js --chapter-iii` (16 pages). The flowcharts were already correct.
+
 ## 2026-12-18 — Chapters I and II checked against the game and fixed
 
 - Checked `LAMBERTO - CHAPTER 1 - INTRODUCTION (2026-12-17).docx` and `LAMBERTO -CHAPTER 2-FINAL.docx` against [[Game Spec]], the game code, [[Guidelines - Writing Chapters 1-3]], [[Writing Rules]], [[Chapter II Writing Rules]], [[Chapter II RRL Submission Requirements]], grammar and citations.
