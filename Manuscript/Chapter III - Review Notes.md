@@ -1,0 +1,38 @@
+---
+title: "Chapter III – Review Notes"
+project: DIVIRUSH
+status: open
+tags: [divirush, manuscript, chapter-3, review]
+---
+
+# Chapter III – Review Notes
+
+Working notes for [[Chapter III - Draft]]. Rules: [[Chapter III - Portable Rules and Creation Guide]]. Sources: [[Chapter III - References]].
+
+## Adviser comments
+
+| Comment | Location | Correction |
+|---|---|---|
+
+## Settled by the researcher (2026-12-08)
+
+- The development computer is the Intel Core i5 computer of the pre-proposal.
+- Piskel and Clip Studio Paint were both used.
+- The Grade 4 teacher has the checking role. Parents have no role in the chapter.
+- The Welcome, Profile and Trophies screens are in Chapters I and III ([[D-035 Manuscript and Game Follow Each Other]]).
+- Page numbers are centered.
+
+## Open decisions
+
+1. **Editing software.** Both tools are confirmed. What each one was used for (Piskel for sprites, Clip Studio Paint for characters and larger pictures) still needs to be confirmed.
+2. **Computer details.** The exact Core i5 model and the kind of storage (solid-state or hard disk) are not recorded.
+3. **User-device targets.** No phone or tablet test is recorded, so the list stays a list of targets. The game file can be installed from Android 7.0, while the manuscript targets Android 10 or later.
+4. **Figure numbers.** Figures 4 to 8 continue from Chapter II. Check them when the manuscript is assembled.
+5. **Trophies in Chapter I.** Specific objective 3 lists the game elements but not the trophies. The wording was left unchanged.
+
+## Revision history
+
+| Date | Change |
+|---|---|
+| 2026-12-08 | First draft by the researcher's guide, with five flowcharts (`attachments/chapter-iii-flowchart-img01` to `img05`, drawn by `tools/build-flowcharts.py`). |
+| 2026-12-08 | Checked the flowcharts against the game code. Part 4 now shows that the Back button on the Paused card returns to Level Select. Word file: the v2 copy. |
