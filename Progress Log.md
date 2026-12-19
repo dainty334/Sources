@@ -9,6 +9,13 @@ tags: [divirush, log]
 
 Newest entry first. Each entry records what was done, what was decided, and what is still open.
 
+## 2026-12-19 — Full check of Chapter III
+
+- Checked [[Chapter III - Draft]] against the game code, [[Game Spec]], [[Chapter III - Portable Rules and Creation Guide]] and [[Chapter III - References]]. The versions, renderer, export architectures, rules, structure and all 14 citations match.
+- The chapter said the item bank holds the Division Words questions, but the game keeps them in `scripts/rules/words_questions.gd`. The researcher chose to change the chapter: only the division items are in the item bank, and the GDScript paragraph now names the 15 Words questions.
+- Also fixed: the Technicality section names the worked solution, the Paused card of a Words level returns to Words Select, and the long Part 3 and Part 4 paragraphs are split.
+- Built `Manuscript/LAMBERTO - CHAPTER 3 - TECHNICAL BACKGROUND (2026-12-19 v3).docx` (17 pages). Still open: the Android version gap (open decision 3) and whether Chapter III needs its own bibliography.
+
 ## 2026-12-19 — Trophy banner and Words trophies in Chapter III
 
 - Checked every trophy statement in [[Chapter III - Draft]] against the game: 29 trophies, the three Words trophies, the Featured Trophy, and trophies saved after every play all match.
