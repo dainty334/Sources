@@ -200,3 +200,98 @@ Table 9 presents the "Leave DiviRush?" card, which shows when the learner taps E
 | Performance | The game never closes without asking first |
 | Controls | Tap; Android Back on the Start-up Menu opens the same card |
 
+Table 10 presents Episode Select.
+
+*Table 10. Episode Select*
+
+| Part | Description |
+| --- | --- |
+| Input | A tap on an episode card |
+| Process | Checks which episodes are open |
+| Output | Five episode cards, Episode 1, Division Words, first; Episode 1 shows how many of its Words levels are passed |
+| Performance | Only an open episode can be chosen; a closed one says how to open it |
+| Controls | Tap; Back |
+
+Table 11 presents Words Select, the screen of Episode 1.
+
+*Table 11. Words Select*
+
+| Part | Description |
+| --- | --- |
+| Input | A tap on a Words level card |
+| Process | Checks which Words levels are open |
+| Output | Three cards: Words Easy, Words Medium, and Words Hard, with a tick on each passed level |
+| Performance | Words Medium opens after Words Easy is passed, and Words Hard after Words Medium |
+| Controls | Tap; Back |
+
+Table 12 presents the Words screen, where the learner answers the questions of a Words level.
+
+*Table 12. Words Screen*
+
+| Part | Description |
+| --- | --- |
+| Input | A tap on an answer button |
+| Process | Shuffles the 5 questions, marks each answer, and counts the right answers |
+| Output | One question at a time with wide answer buttons; a wrong button turns red and the right one green; at the end, the number right out of 5 and a banner for any trophy earned |
+| Performance | 4 or 5 right passes the level; there is no timer and there are no points |
+| Controls | Tap; the Pause button or Android Back opens the Paused card |
+
+Table 13 presents Difficulty Select.
+
+*Table 13. Difficulty Select*
+
+| Part | Description |
+| --- | --- |
+| Input | A tap on Easy, Medium, or Hard |
+| Process | Checks which difficulties of the episode are open |
+| Output | The three difficulties of the chosen episode |
+| Performance | Medium opens after Easy Level 5 is passed, and Hard after Medium Level 5 |
+| Controls | Tap; Back |
+
+Table 14 presents Level Select.
+
+*Table 14. Level Select*
+
+| Part | Description |
+| --- | --- |
+| Input | A tap on a level card |
+| Process | Checks which levels are open and reads the best stars of each |
+| Output | Five level cards, each with its label, such as ÷2 or Mix, and its best stars |
+| Performance | A closed level says which level to pass to open it; any open level can be played again |
+| Controls | Tap; Back |
+
+Table 15 presents the Play screen, where the learner answers the 10 items of a level.
+
+*Table 15. Play Screen*
+
+| Part | Description |
+| --- | --- |
+| Input | A tap on an answer bubble |
+| Process | Shuffles the 10 items, runs the timer of each item, marks each answer, and adds the points |
+| Output | The item card, the answer bubbles, the timer bar, and the score; a red bubble for a wrong tap and the correct bubble in green; the "How to solve it" card after a miss when Show solution is on |
+| Performance | The timer gives 15 seconds on Easy, 10 on Medium, and 7 on Hard; a time-out counts as wrong; the time on the "How to solve it" card is not counted |
+| Controls | Tap; the Pause button or Android Back opens the Paused card |
+
+Table 16 presents the Paused card, which shows when the learner pauses a level or leaves the game during one.
+
+*Table 16. Paused Card*
+
+| Part | Description |
+| --- | --- |
+| Input | A tap on Resume, Restart, Levels, or Settings |
+| Process | Stops the timer; Resume continues the item, Restart starts the level again, Levels returns to Level Select or Words Select, and Settings shows the switches on the card |
+| Output | The Paused card over the item, with four icon buttons |
+| Performance | The item keeps its time left; Restart and Levels save nothing from the stopped play |
+| Controls | Tap; Android Back resumes the level |
+
+Table 17 presents the Level End screen.
+
+*Table 17. Level End*
+
+| Part | Description |
+| --- | --- |
+| Input | A tap on Next Level, Play again, or Levels |
+| Process | Counts the stars from the correct answers, saves the best stars, score, and time, opens the next level after a pass, and checks for new trophies |
+| Output | The stars, the score, and the time, "Level passed!" or "Try again!", "New best!" when a best is beaten, and a banner for any trophy earned |
+| Performance | 8 of 10 correct earns 1 star, 9 earns 2, and 10 earns 3; fewer than 8 does not pass |
+| Controls | Tap |
