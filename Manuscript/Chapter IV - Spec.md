@@ -83,7 +83,7 @@ Each ticket is one piece of the draft, written in its own session from this spec
 | --- | --- | --- |
 | T1 Opening and Agile | 1 | – (drafted 2026-12-19 in [[Chapter IV - Draft]]) |
 | T2 Fishbone and functional decomposition | 5, 6 | – (drafted 2026-12-19) |
-| T3 Technical feasibility | 7, 8 | – |
+| T3 Technical feasibility | 7, 8 | – (drafted 2026-12-19) |
 | T4 Requirements modeling tables | 12 | T2 (same screen names) |
 | T5 Object modeling diagrams | 13–16 | T2 |
 | T6 Risk assessment | 17 | – |
