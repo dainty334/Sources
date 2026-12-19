@@ -9,6 +9,13 @@ tags: [divirush, log]
 
 Newest entry first. Each entry records what was done, what was decided, and what is still open.
 
+## 2026-12-19 — Chapter IV ticket T2: fishbone and functional decomposition
+
+- Added the Requirements Specification and Operational Feasibility openings to [[Chapter IV - Draft]], with the Fishbone Diagram (Figure 10) and the Functional Decomposition Diagram (Figure 11) and their explanations.
+- The fishbone has one problem, slow recall of basic division facts, and seven causes under Method, Materials, People and Environment, each taken from the Chapter I evidence. A cause about home devices was left out because no evidence shows how they are used.
+- The functional decomposition follows the Game Spec screens: Start-up Menu, Profile, Play (Division Words and the four fact episodes), How to Play, Trophies, Settings and Exit.
+- `tools/build-chapter-iv-figures.py` now also draws fishbone and tree figures.
+
 ## 2026-12-19 — Chapter IV ticket T1: opening and Agile
 
 - Started [[Chapter IV - Draft]] with the chapter opening, the Agile method, the five steps of each sprint, and the six sprints from the game's git history (Sprint 6, the tryout, uses "will").
