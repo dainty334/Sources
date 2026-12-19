@@ -295,3 +295,73 @@ Table 17 presents the Level End screen.
 | Output | The stars, the score, and the time, "Level passed!" or "Try again!", "New best!" when a best is beaten, and a banner for any trophy earned |
 | Performance | 8 of 10 correct earns 1 star, 9 earns 2, and 10 earns 3; fewer than 8 does not pass |
 | Controls | Tap |
+
+### Object Modeling
+
+This section presents the object models of DiviRush. Object modeling describes a system as a set of objects, each with its own data and the actions it can do, and shows how the objects work together. The section uses four kinds of Unified Modeling Language (UML) diagrams: a use case diagram, a class diagram, sequence diagrams, and activity diagrams.
+
+#### Use Case Diagram
+
+This section presents the use case diagram of DiviRush. The learner is the only user of the game, because the game has no teacher account and keeps its data only on the learner's phone; the teacher checks the item bank outside the game. Figure 12 shows the ten things the learner can do in the game.
+
+![[chapter-iv-img04-use-case.png|540]]
+
+*Figure 12. Use Case Diagram of DiviRush*
+
+The learner creates a profile with a nickname and a buddy on the first start and can change it later on the Profile screen. The learner views the How to Play lessons, plays a Words level of Episode 1, and plays a fact level of Episodes 2 to 5. When an answer is wrong and the "Show solution" switch is on, the learner sees how to solve the missed item on the "How to solve it" card. The learner can pause a level, view the trophies and records, change the settings, and exit the game through the "Leave DiviRush?" card.
+
+#### Class Diagram
+
+This section presents the class diagram of DiviRush. Each box in Figure 13 is a GDScript class of the game: the top part holds the class name, the middle part holds its main data, and the bottom part holds its main functions. A line between two boxes shows that one class uses the other.
+
+![[chapter-iv-img05-class-diagram.png|540]]
+
+*Figure 13. Class Diagram of DiviRush*
+
+Three classes are autoloads, which Godot loads once when the game starts and keeps for the whole play. Game holds the five episodes and the chosen episode, difficulty, and level, and changes the screen with go_to(). Save holds the progress, records, profile, and settings, and writes them to the phone through SaveStore. Audio plays the music and the sound effects. Every screen script extends ScreenBase, which adds the shared header and the hint line and goes back to the screen before.
+
+EpisodeData, LevelData, and DivisionItem hold the item bank: an episode has levels, and a level has division items. During a fact level the Play screen uses LevelRun, which keeps the 10 shuffled items, the score, the correct answers, and the streak, and uses StarRules to count the stars. During a Words level the Words screen uses WordsRun, which keeps the 5 questions from WordsQuestions and the number right. WorkedSolution builds the steps on the "How to solve it" card from a division item. Progress keeps the bests, Records keeps the counts of play, Profile keeps the nickname and buddy, and Trophies checks the goals and gives the trophies earned. Two small helper classes, Scoring and WrongAnswers, are left out of the diagram so that it stays readable.
+
+#### Sequence Diagrams
+
+This section presents three sequence diagrams of DiviRush. A sequence diagram shows the messages between the learner and the parts of the game in the order they happen, from top to bottom. A solid arrow is a call, a dashed arrow is a reply, and a box marked "loop" holds the messages that repeat.
+
+Figure 14 shows the start of the game. The Start-up Menu loads the saved data. After Tap to Start, it opens the Main Menu when a nickname is saved, or the Welcome screen when none is saved. On the Welcome screen the learner enters a nickname and picks a buddy, Save keeps the profile, and the How to Play lessons open before the Main Menu.
+
+![[chapter-iv-img06-sequence-startup.png|540]]
+
+*Figure 14. Sequence Diagram of Starting the Game*
+
+Figure 15 shows a fact level. The Play screen starts a new LevelRun with 10 shuffled items. For each item, LevelRun gives the item and the answer choices, the timer starts, and the learner taps a bubble. The Play screen sends the answer with submit_answer(), and LevelRun replies with right or wrong and the points. The learner then sees the feedback, or the "How to solve it" card after a wrong answer when the switch is on. After the tenth item, Save keeps the bests and gives any new trophies with record_result(), and the Level End screen shows the stars, the score, and the time.
+
+![[chapter-iv-img07-sequence-fact-level.png|540]]
+
+*Figure 15. Sequence Diagram of Playing a Fact Level*
+
+Figure 16 shows a Words level. The Words screen starts a new WordsRun with 5 shuffled questions. For each question, the learner taps an answer, WordsRun checks it with submit(), and the screen turns the tapped button red and the right one green when the answer is wrong. After the fifth question, Save keeps the best result and gives any new trophies with record_words(), and the screen shows the number right, such as "4 of 5 right".
+
+![[chapter-iv-img08-sequence-words-level.png|540]]
+
+*Figure 16. Sequence Diagram of Playing a Words Level*
+
+#### Activity Diagrams
+
+This section presents three activity diagrams of DiviRush. An activity diagram shows the steps of a task and the choices along the way. A filled circle is the start, a rounded box is a step, a diamond is a choice or the place where paths join, and a circle with a dot is the end. The Paused card is left out of these diagrams, because pausing stops a step for a time but does not change its path.
+
+Figure 17 shows the flow of the whole game. After the Start-up Menu, a learner without a saved nickname enters a nickname and a buddy and views the lessons before the Main Menu. From the Main Menu the learner plays a level or opens the lessons, trophies, settings, or profile, and each returns to the Main Menu. Tapping Exit opens the "Leave DiviRush?" card; Stay returns to the Main Menu, and Exit saves the data and closes the game.
+
+![[chapter-iv-img09-activity-app.png|540]]
+
+*Figure 17. Activity Diagram of DiviRush*
+
+Figure 18 shows the steps of a fact level. Each item starts the timer. A correct tap in time adds the points. A wrong tap or a time-out shows the correct answer in green, and the "How to solve it" card follows when the "Show solution" switch is on. After 10 items the game counts the stars and saves the bests, opens the next level when 8 or more are correct, and shows the Level End screen.
+
+![[chapter-iv-img10-activity-fact-level.png|540]]
+
+*Figure 18. Activity Diagram of Playing a Fact Level*
+
+Figure 19 shows the steps of a Words level. Each of the 5 questions waits for a tap with no timer. A right answer turns green and counts as one right, while a wrong answer turns red and the right one turns green. After the fifth question the game saves the best result. When 4 or more are right, it opens the next Words level, or Episode 2 after Words Hard, and then shows the result.
+
+![[chapter-iv-img11-activity-words-level.png|540]]
+
+*Figure 19. Activity Diagram of Playing a Words Level*
