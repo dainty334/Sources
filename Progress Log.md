@@ -9,6 +9,11 @@ tags: [divirush, log]
 
 Newest entry first. Each entry records what was done, what was decided, and what is still open.
 
+## 2026-12-20 — Chapter IV ticket T8: development and deployment
+
+- Added Development to [[Chapter IV - Draft]] after Design: the software and hardware refer to Chapter III and Table 1, Table 20 gives the program specification by folder (autoloads, screens, rules, user interface parts, data types, item bank, assets and tests), the programming environment states the Godot front end and that there is no back end, and Figure 41 is the deployment diagram.
+- The game's art is drawn by `tools/build_art.gd`, not in Piskel or Clip Studio Paint, which can only edit the sprite sheets. Chapter IV says so; [[Open Questions]] item 8 asks whether Chapter III changes to match.
+
 ## 2026-12-20 — Chapter IV ticket T7: design
 
 - Added Design to [[Chapter IV - Draft]] after Risk Assessment: 15 forms (Figures 20 to 34) and 5 reports (Figures 35 to 39) as screenshots from the game's `docs/screenshots` of 17 Dec 2026, each with a short explanation checked against the screen.
