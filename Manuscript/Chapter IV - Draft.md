@@ -392,3 +392,187 @@ Category: TE – Technical Risk; PG – Program Risk; PS – Project Size Risk
 Impact: 1 – Catastrophic; 2 – Critical; 3 – Marginal; 4 – Negligible
 
 Table 18 shows ten risks of DiviRush. Seven are technical risks of the phone and the game, two are program risks of the content and the way the game is played, and one is a project size risk of the number of learners. The probabilities range from 5% to 15%, and the impacts from 2 to 4. No risk is catastrophic, because the game works offline, asks for no internet access, and keeps all its data on the phone. The most critical risks are the loss of the saved progress and a wrong item in the item bank, so the saved progress is checked at each session and every item is checked by the tests and by the teacher.
+
+## Design
+
+This section presents the design of DiviRush: the forms and reports of its user interface, the design of its saved data, and its system architecture.
+
+### Output and User-Interface Design
+
+This section presents the screens of DiviRush as the learner sees them on an Android phone. The screens are shown in the order of the functional decomposition diagram in Figure 11.
+
+#### Forms
+
+This section presents the forms of DiviRush, the screens where the learner gives input to the game by tapping or typing.
+
+Figure 20 shows the Start-up Menu, the first screen of the game. It shows the DiviRush logo, the words "Quick-tap division!", and "Tap to Start". A tap anywhere opens the Main Menu, or the Welcome screen on the first start.
+
+![[chapter-iv-screen01-start-up-menu.png|220]]
+
+*Figure 20. Start-up Menu*
+
+Figure 21 shows the Welcome screen, which shows only on the first start. Ana and Migo greet the learner, who types a nickname and picks a buddy: Ana, Migo, or Both. The line under the box asks for a nickname, not the learner's full name. Next saves the profile and opens the How to Play lessons.
+
+![[chapter-iv-screen02-welcome.png|220]]
+
+*Figure 21. Welcome Screen*
+
+Figure 22 shows the Main Menu. The profile pill at the top left shows the buddy's face, the nickname, and the featured trophy. The buddy stands in the middle and talks in a speech bubble when tapped. The green Play button opens Episode Select, and the bar at the bottom opens How to Play, Trophies, Settings, and Exit.
+
+![[chapter-iv-screen03-main-menu.png|220]]
+
+*Figure 22. Main Menu*
+
+Figure 23 shows the Profile screen. The learner changes the nickname with the pencil button and the buddy with the three cards. The screen also shows the stars of 180, the trophies of 29, and the levels passed of 60, and the featured trophy, which the learner can change with a tap.
+
+![[chapter-iv-screen04-profile.png|220]]
+
+*Figure 23. Profile*
+
+Figure 24 shows one of the eight How to Play lessons. Each lesson has a picture and a line said by the buddy, and the arrows at the bottom turn the pages.
+
+![[chapter-iv-screen05-how-to-play.png|220]]
+
+*Figure 24. How to Play*
+
+Figure 25 shows the Settings screen with five switches: Music, Sound effects, Vibration, Vinculum, and Show solution. Each switch is saved when it is tapped, and Done returns to the Main Menu.
+
+![[chapter-iv-screen06-settings.png|220]]
+
+*Figure 25. Settings*
+
+Figure 26 shows Episode Select with the five episodes. Each card shows the episode's name and the divisions it covers. An open episode shows its stars, or its passed Words levels for Episode 1, and a locked episode shows a lock.
+
+![[chapter-iv-screen07-episode-select.png|220]]
+
+*Figure 26. Episode Select*
+
+Figure 27 shows Words Select, the three levels of Episode 1, Division Words. Each card shows its number of questions and choices and that it has no timer. Words Medium and Words Hard stay locked until the level before is passed.
+
+![[chapter-iv-screen08-words-select.png|220]]
+
+*Figure 27. Words Select*
+
+Figure 28 shows a question on the Words screen. The card shows a division and asks for the name of one of its numbers, and the learner taps one of the wide answer buttons. The top shows the question number of 5, and the Pause button is at the top left.
+
+![[chapter-iv-screen09-words-easy.png|220]]
+
+*Figure 28. Words Screen*
+
+Figure 29 shows Difficulty Select for Episode 2. Each card shows the number of bubbles and the seconds per item, and the stars earned. Medium and Hard stay locked until the difficulty before is passed.
+
+![[chapter-iv-screen10-difficulty-select.png|220]]
+
+*Figure 29. Difficulty Select*
+
+Figure 30 shows Level Select with the five levels of one difficulty. Each card shows the level number, the division it practices, such as ÷2 or Mix, and its best stars. A locked level shows a lock.
+
+![[chapter-iv-screen11-level-select.png|220]]
+
+*Figure 30. Level Select*
+
+Figure 31 shows the Play screen. The top shows the Pause button, the episode, difficulty, and level, and the score. Under them are ten dots for the ten items, the item number, and the timer bar with the seconds left. The item card shows the division, and the learner taps the bubble with the answer.
+
+![[chapter-iv-screen12-play.png|220]]
+
+*Figure 31. Play Screen*
+
+Figure 32 shows the "How to solve it" card, which takes the place of the bubbles after a wrong answer when Show solution is on. It shows the long division steps, the multiplication check, and the answer, and Next goes on to the next item.
+
+![[chapter-iv-screen13-play-solution.png|220]]
+
+*Figure 32. How to Solve It Card*
+
+Figure 33 shows the Paused card over a level. The item and the bubbles are hidden while the card shows. Resume goes on with the level, Restart starts it again, Levels returns to Level Select, and Settings shows the switches on the card.
+
+![[chapter-iv-screen14-play-paused.png|220]]
+
+*Figure 33. Paused Card*
+
+Figure 34 shows the "Leave DiviRush?" card, which opens from Exit on the Main Menu. Stay closes the card, and Exit saves the data and closes the game.
+
+![[chapter-iv-screen15-exit-confirm.png|220]]
+
+*Figure 34. Leave DiviRush? Card*
+
+#### Reports
+
+This section presents the reports of DiviRush, the screens that show the learner's results. The game prints no paper reports; these screens show the results on the phone.
+
+Figure 35 shows the Level End screen after a fact level. It shows "Level passed!" or "Try again!", the stars, the number correct of 10, the score, the time, and the best score and time. "New best!" shows when a best is beaten, and a banner shows each trophy earned. Next Level, Play again, and Levels lead on.
+
+![[chapter-iv-screen16-level-end.png|220]]
+
+*Figure 35. Level End*
+
+Figure 36 shows the result of a Words level. It shows "Words passed!" or "Try again!", the number right of 5, and a banner for each trophy earned, with Next Level, Play again, and Words.
+
+![[chapter-iv-screen17-words-end.png|220]]
+
+*Figure 36. Words Result*
+
+Figure 37 shows the Trophies tab. It shows how many of the 29 trophies are earned and 12 trophies on each page, with the arrows at the bottom to turn the pages. An earned trophy shows its picture in colour, and one not yet earned is grey with a small lock.
+
+![[chapter-iv-screen18-trophies.png|220]]
+
+*Figure 37. Trophies*
+
+Figure 38 shows the card of a trophy, which opens when a trophy is tapped. It shows the trophy's name, picture, and goal, and the day it was earned, or how far along the learner is for one not yet earned.
+
+![[chapter-iv-screen19-trophy-card.png|220]]
+
+*Figure 38. Trophy Card*
+
+Figure 39 shows the Records tab. Six tiles show the stars of 180, the levels passed of 60, the levels played, the right answers, the best streak, and the time played. Under them, a bar for each of Episodes 2 to 5 shows its stars of 45.
+
+![[chapter-iv-screen20-records.png|220]]
+
+*Figure 39. Records*
+
+### Data Design
+
+This section presents the data design of DiviRush. The game uses no database and no server. It keeps all its data in one save file, `user://save.cfg`, in the game's own private folder on the phone. The file is a Godot ConfigFile, a plain text file in sections, and the game writes it after each level, after each change of a setting or the profile, and when the game goes to the background.
+
+Figure 40 shows the parts of the save file and how they connect. The save file holds one profile, one set of settings, and one set of records, a best for each fact level played, up to 60, and a best for each Words level played, up to 3. The records hold each trophy earned, up to 29, with the day it was earned.
+
+![[chapter-iv-img12-entity-relationship.png|540]]
+
+*Figure 40. Entity Relationship Diagram of the Save File*
+
+Table 19 presents the data dictionary of the save file. Each row is one value in the file, with its section, its type, and what it keeps.
+
+*Table 19. Data Dictionary of the Save File*
+
+| Section | Key | Type | Description |
+| --- | --- | --- | --- |
+| meta | version | Integer | The layout of the save file, now 6; older files still load |
+| profile | nickname | Text | The learner's nickname, up to 12 letters, numbers, or spaces |
+| profile | buddy | Text | The buddy: Ana, Migo, or Both |
+| profile | featured | Text | The featured trophy's id, such as first_star, or empty for none |
+| settings | music, sfx, vibration, vinculum, solution | True or false | The five Settings switches; all are on at the start |
+| records | levels_played | Integer | The number of levels played |
+| records | correct_total | Integer | The number of right answers in all levels |
+| records | best_streak | Integer | The most right answers in a row in one level |
+| records | seconds_played | Decimal | The time played, in seconds |
+| records | trophies | List of text | The trophies earned |
+| records | trophy_dates | Pairs of text | The day each trophy was earned |
+| records | failed_levels | List of text | The levels played but not yet passed |
+| records | comebacks | Integer | The levels passed after a try that did not pass |
+| records | days_played, last_day | Integer, text | The number of days the game was played and the last of those days |
+| records | run_streak, best_run_streak | Integer | The right answers in a row across levels, now and at best |
+| one section per fact level, such as e1_easy_l3 | stars, score, time | Integer, integer, decimal | The best stars (0 to 3), the best score, and the best time in seconds of that level |
+| words | easy, medium, hard | Integer | The most right answers (0 to 5) in each Words level |
+
+The name of a fact level's section joins its episode, difficulty, and level. The episodes in these names are counted from the fact episodes, so e1 is Episode 2, Easy Facts, in the game.
+
+### System Architecture
+
+This section presents the system architecture of DiviRush, which covers its network model, network topology, and security.
+
+#### Network Model and Topology
+
+DiviRush uses no network. It runs on one Android phone, needs no internet connection, and does not ask for the internet permission, so no network model or network topology applies. Each phone keeps its own copy of the game and its own save file, and the phones do not share any data.
+
+#### Security
+
+DiviRush keeps the learner's data safe in three ways. First, the save file is kept in the game's private folder, where other apps on the phone cannot read it. Second, the game has no accounts and no passwords, and it keeps only a nickname; the Welcome screen asks for a nickname, not the learner's full name. Third, no data leaves the phone, because the game sends nothing over the internet.
