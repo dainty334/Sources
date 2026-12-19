@@ -645,3 +645,31 @@ er.line([(475, rb), (475, tt)], width=0.7)
 er.label('1', 485, rb + 12, size=10, anchor='lm')
 er.label('0..29', 485, tt - 10, size=10, anchor='lm')
 er.save()
+
+
+# Figure 41: where the parts of DiviRush are built and where they run (Development, Deployment Diagram).
+def node3d(f, x, y, w, h, title, d=12):
+    """A UML node: a box with a top and a side drawn as if seen in 3D, and its name at the top left."""
+    f.box('', x, y, w, h)
+    l, t, r, b = x - w / 2, y - h / 2, x + w / 2, y + h / 2
+    f.line([(l, t), (l + d, t - d), (r + d, t - d), (r, t)], width=1.0)
+    f.line([(r + d, t - d), (r + d, b - d), (r, b)], width=1.0)
+    f.text(title, l + 10, t + 16, size=12, bold=True)
+
+
+dep = Uml('chapter-iv-img13-deployment', 950, 470)
+node3d(dep, 215, 250, 380, 390, '«device» Development Computer (Windows 11)')
+dep.box('Godot Engine 4.7.2', 215, 115, 320, 42)
+dep.box('DiviRush project: scenes, GDScript\nfiles, item bank, art, sound', 215, 185, 320, 56)
+dep.box('GUT 9.7.1 unit tests', 215, 255, 320, 42)
+dep.box('OpenJDK 17 and Android SDK\n(Build-Tools 36)', 215, 325, 320, 50)
+dep.box('«artifact» DiviRush.apk\n(about 65 MB, signed)', 215, 405, 320, 50, bold=True)
+node3d(dep, 725, 250, 400, 390, '«device» Android Phone or Tablet (Android 7.0 or later)')
+dep.box('«app» DiviRush\n(com.divirush.game, version 0.1.0)', 725, 115, 340, 50, bold=True)
+dep.box('Godot runtime with the Compatibility\nrenderer (OpenGL ES 3.0)', 725, 190, 340, 50)
+dep.box('Game scenes, GDScript files,\nitem bank, art and sound', 725, 260, 340, 50)
+dep.box('Touchscreen, speaker and vibration', 725, 325, 340, 42)
+dep.box('«file» user://save.cfg\n(the app\'s private folder)', 725, 400, 340, 50)
+dep.dash([(375, 405), (523, 405)], arrow=True)  # the APK is installed on the phone or tablet
+dep.label('installs on', 449, 393, size=10.5)
+dep.save()
