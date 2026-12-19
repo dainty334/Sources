@@ -150,4 +150,5 @@ Choices: [[D-041 Chapter IV Method and Layout]] · Sample: [[Chapter IV - Sample
 4. **Schedule dates** for the Gantt chart, by sprint.
 5. **Costs** for the cost and benefit analysis (for example, Clip Studio Paint, devices, printing).
 6. **Test plan survey:** use a survey like the sample's, or one the adviser gives.
+7. **Risk estimates:** the probabilities in the Risk Assessment table (Table 18 in [[Chapter IV - Draft]]) are the draft's estimates of 5% to 15%; confirm or change them, and the impact of each risk.
 
