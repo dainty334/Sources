@@ -20,7 +20,7 @@ At present, Grade 4 Mathematics classes at the school are held face-to-face. As 
 
 The current materials have a limit. Printed worksheets cannot show by themselves whether an answer is correct at the moment it is written. In September 2026, the researcher observed that Grade 4 learners answered basic division facts slowly and that many counted on their fingers. The Grade 4 Mathematics teacher also stated that the learners cannot do division quickly.
 
-DiviRush will respond to this difficulty with short and timed practice on an Android phone or tablet. Each level will show 10 division items, and the learner will tap the bubble that holds the correct answer. The game will mark each answer at once, show the correct answer after a mistake, and give points and stars. It will be adaptive because new levels, difficulties, and episodes will open only after the learner passes the earlier ones.
+DiviRush will respond to this difficulty with short and timed practice on an Android phone or tablet. Each level will show 10 division items, and the learner will tap the bubble that holds the correct answer. The game will mark each answer at once, show the correct answer and how to solve the item after a mistake, and give points and stars. It will be adaptive because new levels, difficulties, and episodes will open only after the learner passes the earlier ones.
 
 The proposed game will also have clear limits. It will be for one player, and it will have no user accounts, website, or teacher dashboard. It will cover basic division facts only, and it will not replace classroom lessons. Its scores and records will describe gameplay, not the learner's achievement in Mathematics.
 
@@ -143,7 +143,7 @@ This section explains the main activity of the game. Figure 7 shows the flow of 
 
 The game will load the 10 items of the level and shuffle them. It will then show one item, the answer bubbles, and the timer. Easy will show three bubbles for 15 seconds, Medium will show four bubbles for 10 seconds, and Hard will show four bubbles for 7 seconds.
 
-Two things may happen next. First, the learner may tap the Pause button, press the Back button of the device, or leave the game, such as by opening another application. The game will then pause and show the Paused card, which has four buttons with icons. Resume will show the same item with the time left, and Restart will begin the level again. Levels will return to Level Select without saving the unfinished level. Settings will show the settings on the same card, so the learner can change them and go back without leaving the level. The Words levels have the same Pause button. Second, the learner may tap a bubble, or the time may end.
+Two things may happen next. First, the learner may tap the Pause button, press the Back button of the device, or leave the game, such as by opening another application. The game will then pause and show the Paused card, which has four buttons with icons. Resume will show the same item with the time left, and Restart will begin the level again. Levels will return to Level Select, or to Words Select in a Words level, without saving the unfinished level. Settings will show the settings on the same card, so the learner can change them and go back without leaving the level. The Words levels have the same Pause button. Second, the learner may tap a bubble, or the time may end.
 
 ![[chapter-iii-flowchart-img04.png|540]]
 
