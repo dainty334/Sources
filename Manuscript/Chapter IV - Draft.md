@@ -576,3 +576,42 @@ DiviRush uses no network. It runs on one Android phone, needs no internet connec
 #### Security
 
 DiviRush keeps the learner's data safe in three ways. First, the save file is kept in the game's private folder, where other apps on the phone cannot read it. Second, the game has no accounts and no passwords, and it keeps only a nickname; the Welcome screen asks for a nickname, not the learner's full name. Third, no data leaves the phone, because the game sends nothing over the internet.
+
+## Development
+
+This section presents the development of DiviRush: the software, hardware, and program specification, the programming environment, and the deployment of the game.
+
+### Software, Hardware, and Program Specification
+
+This section presents the tools and the program of DiviRush. The software and hardware used to build the game are described in Chapter III, and Table 1 compares the development computer with the target devices. In short, the game was built on a Windows 11 computer with Godot Engine 4.7.2 and written in GDScript in Visual Studio Code. It was tested with Godot Unit Test (GUT) 9.7.1 and exported to Android with OpenJDK 17 and the Android SDK, and its changes were kept with Git and GitHub. Its pictures were drawn by a GDScript tool of the project, `tools/build_art.gd`, which saves each picture as a Scalable Vector Graphics (SVG) drawing and a Portable Network Graphics (PNG) sprite sheet; the sprite sheets can be edited in Piskel or Clip Studio Paint.
+
+Table 20 presents the program specification of DiviRush. The program is split into groups of files, and each group has one job.
+
+*Table 20. Program Specification*
+
+| Group | Folder | Files | What it does |
+| --- | --- | --- | --- |
+| Autoloads | `scripts/autoloads/` | 3 GDScript files | Load once when the game starts and stay for the whole play: Game changes the screens and holds the chosen episode, difficulty, and level; Save keeps and writes the saved data; Audio plays the music and the sound effects |
+| Screens | `scripts/screens/` and `scenes/screens/` | 14 GDScript files and 14 scenes | One script and one scene for each screen, from the Start-up Menu to Level End |
+| Rules | `scripts/rules/` | 14 GDScript files | The rules of the game, apart from the screens: the timer and points of a level, the stars, the trophies, the progress, the records, the profile, the Words questions, the worked solutions, and the save file |
+| User interface parts | `scripts/ui/` | 21 GDScript files | The parts that the screens share, such as the answer bubbles, the timer bar, the progress dots, the buddies, the Paused card, the "How to solve it" card, and the colours and buttons of the game |
+| Data types | `scripts/resources/` | 3 GDScript files | The shapes of the item bank data: an episode, a level, and a division item |
+| Item bank | `resources/episodes/` | 4 resource files | The division items of the four fact episodes, Episodes 2 to 5 |
+| Assets | `assets/` | Pictures, sounds, and one font | The sprites of the buddies, bubbles, stars, and trophies, the music and sound effects, and the Fredoka font |
+| Tests | `tests/unit/` | 31 GDScript files | The GUT tests that check the rules and play the screens |
+
+### Programming Environment
+
+This section presents the programming environment of DiviRush. The front end is the part of the game the learner sees and taps. It was built as Godot scenes, one for each screen, with GDScript files that draw the screens and answer the learner's taps. The screens use the Compatibility renderer, so they run on phones that support OpenGL ES 3.0.
+
+DiviRush has no back end. It uses no server, no database, and no internet connection. The work that a back end would do, such as checking the answers and keeping the progress, is done by the rules and autoloads inside the game on the phone, and the data is kept in one save file, as the Data Design section explains.
+
+### Deployment Diagram
+
+This section presents the deployment diagram of DiviRush. A deployment diagram shows the devices of a system and the parts that run on each one. Figure 41 shows the two devices of DiviRush.
+
+![[chapter-iv-img13-deployment.png|540]]
+
+*Figure 41. Deployment Diagram of DiviRush*
+
+On the development computer, Godot Engine 4.7.2 holds the DiviRush project, GUT runs its tests, and OpenJDK 17 and the Android SDK export the project as a signed APK file of about 65 MB. The APK is installed on an Android phone or tablet with Android 7.0 or later. There the game runs as the app com.divirush.game, version 0.1.0, on the Godot runtime with the Compatibility renderer. The app uses the touchscreen, the speaker, and the vibration of the device, and it keeps its save file, `user://save.cfg`, in its own private folder.
