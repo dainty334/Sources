@@ -365,3 +365,30 @@ Figure 19 shows the steps of a Words level. Each of the 5 questions waits for a 
 ![[chapter-iv-img11-activity-words-level.png|540]]
 
 *Figure 19. Activity Diagram of Playing a Words Level*
+
+### Risk Assessment/Analysis
+
+This section presents the risk assessment of DiviRush, which names the risks that may happen when the game is installed and used in the study, and the ways to deal with each one. Each risk has a category, a probability, an impact, and its Risk Mitigation, Monitoring, and Management (RMMM). The probability is the researcher's estimate of how often the risk may happen during the study, and the impact is how much harm it brings when it happens, from 1 for the most harm to 4 for the least.
+
+*Table 18. Risk Assessment/Analysis*
+
+| Risk | Category | Probability | Impact | RMMM |
+| --- | --- | --- | --- | --- |
+| Lost progress after the game is uninstalled or its app data is cleared | TE | 10% | 2 | Mitigation: the learners and the teacher are told not to uninstall the game or clear its data during the study. Monitoring: the Stars and Levels passed on the Profile screen are checked at each session. Management: the game is installed again and the learner starts from the beginning. |
+| Not enough storage space to install the game | TE | 10% | 3 | Mitigation: the free space is checked before the game, about 65 MB, is installed. Monitoring: Android shows a message when the installation fails. Management: unused files are removed, or the game is installed on another phone. |
+| Android version older than 7.0 | TE | 5% | 3 | Mitigation: the Android version is checked in the phone's settings before the installation. Monitoring: the installation is refused on an older phone. Management: the learner uses another phone. |
+| Slow or lagging game on a low-cost phone | TE | 10% | 3 | Mitigation: the game uses the light Compatibility renderer, and other apps are closed before playing. Monitoring: the researcher watches the play during the tryout. Management: the game is restarted; the bests are already saved after each level. |
+| The game is left in the middle of a level by a call, a message, or a low battery | TE | 15% | 4 | Mitigation: the game pauses the level when it leaves the screen and saves when it goes to the background. Monitoring: the Paused card shows when the learner comes back. Management: the learner taps Resume or Restart. |
+| Broken save file | TE | 5% | 2 | Mitigation: only the game writes the save file, in its own private folder on the phone. Monitoring: the game starts with no nickname or progress. Management: the game makes a new save file, and the learner starts again. |
+| Harmful file or virus on the phone | TE | 5% | 3 | Mitigation: the game is installed only from the researcher's APK file and needs no internet connection. Monitoring: the phone's own security scan. Management: the harmful file is removed, and the game is installed again. |
+| Wrong answer in the item bank | PG | 5% | 2 | Mitigation: automated tests check every item, and the teacher checks the items. Monitoring: the learners and the teacher report an item that looks wrong. Management: the researcher fixes the item and gives a new APK file. |
+| Two learners share one phone and one profile | PG | 15% | 3 | Mitigation: one learner plays on one phone during each session. Monitoring: the nickname on the Profile pill is checked before play. Management: the learner plays on another phone. |
+| Fewer than 40 learners take the tryout and the survey | PS | 10% | 3 | Mitigation: the tryout is set on a regular class day with the teacher. Monitoring: the attendance is checked at each session. Management: a second session is held for the absent learners. |
+
+Legend:
+
+Category: TE – Technical Risk; PG – Program Risk; PS – Project Size Risk
+
+Impact: 1 – Catastrophic; 2 – Critical; 3 – Marginal; 4 – Negligible
+
+Table 18 shows ten risks of DiviRush. Seven are technical risks of the phone and the game, two are program risks of the content and the way the game is played, and one is a project size risk of the number of learners. The probabilities range from 5% to 15%, and the impacts from 2 to 4. No risk is catastrophic, because the game works offline, asks for no internet access, and keeps all its data on the phone. The most critical risks are the loss of the saved progress and a wrong item in the item bank, so the saved progress is checked at each session and every item is checked by the tests and by the teacher.
