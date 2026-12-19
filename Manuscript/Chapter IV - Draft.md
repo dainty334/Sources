@@ -30,3 +30,37 @@ The researcher built DiviRush in five sprints, and a sixth sprint will test the 
 - **Sprint 4 – Profile, Trophies, and Records:** The researcher added the Welcome and Profile screens, the Trophies pages, My Records, and the picture lessons of How to Play.
 - **Sprint 5 – Revisions:** The researcher added the Division Words episode, the vinculum, the Words trophies, the worked solution after a missed item, and the Pause button.
 - **Sprint 6 – Testing and Tryout:** One Grade 4 section will play the game, and the learners will answer a survey. The researcher will then make the changes that the tryout shows are needed.
+
+## Requirements Specification
+
+This section describes the causes of the problem that DiviRush responds to and the functions that the game provides. It also explains the technical, schedule, and economic feasibility of the game, the requirements of each screen, the object models, and the risks.
+
+### Operational Feasibility
+
+This section explains whether DiviRush can work in the setting of its users. It presents the causes of the problem in a fishbone diagram and the functions of the game in a functional decomposition diagram.
+
+#### Fishbone Diagram
+
+This section presents the causes of the main problem of the study. Figure 10 shows the problem at the head of the diagram: Grade 4 learners recall basic division facts slowly. The causes are grouped into four categories: Method, Materials, People, and Environment. Each cause comes from the evidence reported in Chapter I.
+
+![[chapter-iv-img02-fishbone.png|540]]
+
+*Figure 10. Fishbone Diagram of Slow Recall of Basic Division Facts*
+
+Under Method, practice relies on repeated drills without game elements, which may not hold the interest of the learners. The answers on paper are also checked only after the work is handed in. Under Materials, the textbook of the Department of Education and printed worksheets are the main materials for practice, and these worksheets cannot mark an answer as it is written.
+
+Under People, the researcher observed in September 2026 that many learners counted on their fingers, and the Grade 4 Mathematics teacher stated that the learners cannot do division quickly. Learners may also lose interest in drills that repeat the same kind of item. Under Environment, learners have few chances for engaging division practice outside the classroom, although 27 of 33 parents reported that their child has a device for learning.
+
+DiviRush responds to these causes. Its quick-tap levels add game elements to practice, it marks each answer at once, and it can be played at home on an Android phone or tablet.
+
+#### Functional Decomposition Diagram
+
+This section presents the functions of DiviRush and how they are divided. Figure 11 shows the game at the top level and its main functions below it, from the Start-up Menu to Exit.
+
+![[chapter-iv-img03-functional-decomposition.png|540]]
+
+*Figure 11. Functional Decomposition Diagram of DiviRush*
+
+The Start-up Menu opens the game, and the Profile function keeps the learner's nickname and buddy. A new learner enters these on the Welcome screen, and the Profile screen lets the learner change them and choose a featured trophy. The Play function leads to Episode Select. Episode 1, Division Words, has a Words Select screen and three Words levels. The four fact episodes each have a Difficulty Select screen, a Level Select screen, the Play screen, and the Level End screen. The Play screen shows the items, the timer, and the worked solution after a missed item, and its Pause button opens the Paused card.
+
+The How to Play function shows eight picture lessons, and the last lesson lets the learner try one item without a timer. The Trophies function has two tabs, Trophies and Records. The Settings function turns the music, sound effects, vibration, vinculum, and worked solution on or off. The Exit function asks the learner to confirm, then saves the data and closes the game.
