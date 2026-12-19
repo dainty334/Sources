@@ -9,6 +9,12 @@ tags: [divirush, log]
 
 Newest entry first. Each entry records what was done, what was decided, and what is still open.
 
+## 2026-12-20 — Chapter IV ticket T9: testing
+
+- Added Testing to [[Chapter IV - Draft]] after Development: the 31 GUT test files are grouped into six unit test groups (Table 21, 16 files, 153 tests) and five integration test groups (Table 22, 15 files, 115 tests).
+- The tests were run again on 2026-12-20: 268 of 268 passed, with 13,533 checks. The test files keep the old episode numbers in their names (for example `test_episode_two.gd` is Episode 3, Middle Facts); the chapter uses the game's episode numbers.
+- Added bitwes (n.d.), the GUT source of Chapter III, to [[Chapter IV - References]].
+
 ## 2026-12-20 — Chapter IV ticket T8: development and deployment
 
 - Added Development to [[Chapter IV - Draft]] after Design: the software and hardware refer to Chapter III and Table 1, Table 20 gives the program specification by folder (autoloads, screens, rules, user interface parts, data types, item bank, assets and tests), the programming environment states the Godot front end and that there is no back end, and Figure 41 is the deployment diagram.
