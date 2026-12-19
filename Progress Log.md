@@ -9,6 +9,12 @@ tags: [divirush, log]
 
 Newest entry first. Each entry records what was done, what was decided, and what is still open.
 
+## 2026-12-19 — Chapter IV ticket T3: technical feasibility
+
+- Added Technical Feasibility to [[Chapter IV - Draft]]: Compatibility Checking with Table 1 (development computer and target devices, from Chapter III) and Relevance of the Technologies.
+- Facts checked for it on 2026-12-19: all 268 GUT tests passed on the development computer; the APK of 2026-12-17 is about 65 MB and holds both 32-bit and 64-bit Arm builds; it installs from Android 7.0, so the Android 10 target is within range. The text says that a check on the learners' own devices will happen in the tryout (Sprint 6).
+- Added the four Godot pages that Chapter III already cites to [[Chapter IV - References]], with the same letters.
+
 ## 2026-12-19 — Chapter IV ticket T2: fishbone and functional decomposition
 
 - Added the Requirements Specification and Operational Feasibility openings to [[Chapter IV - Draft]], with the Fishbone Diagram (Figure 10) and the Functional Decomposition Diagram (Figure 11) and their explanations.
