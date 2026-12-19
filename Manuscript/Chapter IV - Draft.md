@@ -64,3 +64,29 @@ This section presents the functions of DiviRush and how they are divided. Figure
 The Start-up Menu opens the game, and the Profile function keeps the learner's nickname and buddy. A new learner enters these on the Welcome screen, and the Profile screen lets the learner change them and choose a featured trophy. The Play function leads to Episode Select. Episode 1, Division Words, has a Words Select screen and three Words levels. The four fact episodes each have a Difficulty Select screen, a Level Select screen, the Play screen, and the Level End screen. The Play screen shows the items, the timer, and the worked solution after a missed item, and its Pause button opens the Paused card.
 
 The How to Play function shows eight picture lessons, and the last lesson lets the learner try one item without a timer. The Trophies function has two tabs, Trophies and Records. The Settings function turns the music, sound effects, vibration, vinculum, and worked solution on or off. The Exit function asks the learner to confirm, then saves the data and closes the game.
+
+### Technical Feasibility
+
+This section explains whether the technologies of DiviRush can build and run the game. It checks the compatibility of the hardware and software and explains why each technology suits the project. The hardware and software themselves are described in Chapter III.
+
+#### Compatibility Checking (Hardware/Software and Other Technologies)
+
+This section compares the requirements of DiviRush with the development computer and the target devices. Table 1 presents the development computer and the targets for the learners' devices, which come from Chapter III. In the table, GB means gigabytes, RAM means random access memory, MB means megabytes, and OpenGL ES means OpenGL for Embedded Systems.
+
+*Table 1. Development Computer and Target Devices*
+
+| Component | Development computer | Target device of the learner |
+| --- | --- | --- |
+| Operating system | Windows 11, 64-bit | Android 10 or later |
+| Processor | Intel Core i5 | Arm processor, 32-bit or 64-bit |
+| Memory | 16 GB of RAM | At least 2 GB of RAM |
+| Graphics | Intel UHD Graphics 620 | Support for OpenGL ES 3.0 |
+| Storage | 256 GB | At least 150 MB of free space |
+| Input | Keyboard and mouse | Touchscreen |
+
+The development computer was checked by building and testing the game on it. Godot Engine 4.7.2 ran on Windows 11, and it exported the game as an Android Package (APK) with Open Java Development Kit (OpenJDK) 17 and the Android Software Development Kit (SDK). On 19 December 2026, the 268 unit tests of the game ran on this computer, and all of them passed.
+
+The target devices were checked against the game file. The APK contains versions of the game for both 32-bit and 64-bit Arm processors, so it fits either kind of processor. The game uses the Compatibility renderer, which needs OpenGL ES 3.0 on Android (Godot Engine, n.d.-g). The APK built on 17 December 2026 is about 65 MB, which is less than the 150 MB storage target. The exported file can be installed on Android 7.0 or later, so the Android 10 target is within its range.
+
+These checks show that the game can be built and that its file fits the targets. They do not show how the game runs on the learners' phones and tablets. The game will be checked on the devices of the learners during the tryout in Sprint 6.
+
