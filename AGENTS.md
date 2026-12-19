@@ -70,6 +70,7 @@ Run from the vault root. First time on a machine: `npm install --prefix tools` a
 - `node tools/check-vault.js` checks links and embeds, frontmatter `status`/`type`, decision IDs, source URLs, and that every bibliography entry has a `verified` source note. It prints `status: success|warning|error`, one `ERROR`/`WARN` line per problem with its fix, and exits 1 on errors.
 - The pre-commit hook runs the same check with `--staged`, which also blocks edits to `Final/`. Set `ALLOW_FINAL_EDIT=1` only when the researcher supplies a new final version.
 - `node tools/build-docx.js` exports a chapter note to Word (step 5 above).
+- `python tools/build-chapter-iv-figures.py` redraws the Chapter IV figures in `attachments/` as a `.png` and an editable `.drawio` each.
 
 ## Git commits
 
