@@ -89,7 +89,7 @@ Each ticket is one piece of the draft, written in its own session from this spec
 | T6 Risk assessment | 17 | – (drafted 2026-12-20: Table 18; estimates in open item 7) |
 | T7 Design: forms, reports, data design, architecture | 18–21 | T4 (drafted 2026-12-20: Figures 20–40, Table 19) |
 | T8 Development and deployment | 22–24 | T5 (drafted 2026-12-20: Table 20, Figure 41; open item 8) |
-| T9 Testing | 26, 27 | – |
+| T9 Testing | 26, 27 | – (drafted 2026-12-20: Tables 21–22) |
 | T10 Environment | 2–4 | Open Questions items 1–3 |
 | T11 Schedule and economic feasibility | 9–11 | Open Questions items 4, 5 |
 | T12 Test plan | 25 | Open Questions item 6 |
