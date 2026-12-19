@@ -1,0 +1,32 @@
+---
+title: "Chapter IV – Methodology (Draft)"
+project: DIVIRUSH
+status: draft
+date_drafted: 2026-12-19
+tags: [divirush, manuscript, chapter-4]
+---
+
+# CHAPTER IV
+
+# METHODOLOGY
+
+This chapter presents the methodology of DiviRush. It describes the environment of the study, the requirements specifications, the design, the development, and the testing of the game. It also explains the development method that the researcher used to build the game.
+
+The researcher used the Agile development method to build DiviRush. Agile values working software and responding to change more than following a fixed plan (Beck et al., 2001). It also welcomes changing requirements, even late in development. This method fit the project because features were added after the first version of the game was built, such as the Division Words episode, the worked solution, and the Pause button.
+
+In Agile work, a project is divided into sprints. A sprint is a fixed period of one month or less in which one part of the product is made (Schwaber & Sutherland, 2020). At the end of each sprint, the finished work is checked to decide what to change next. Figure 9 shows the five steps that the researcher repeated in each sprint of DiviRush: plan, design, develop, test, and review.
+
+![[chapter-iv-img01-agile-sprint-cycle.png|540]]
+
+*Figure 9. Agile Sprint Cycle of DiviRush*
+
+In the plan step, the researcher chose the features of the sprint. In the design step, the researcher set the screens and rules of these features in the Game Spec, which is the document that describes how the game works. In the develop step, the researcher wrote the GDScript code and added the art and sounds. In the test step, the researcher ran the unit tests and played the game on the development computer. In the review step, the researcher checked the result against the Game Spec and listed the changes for the next sprint.
+
+The researcher built DiviRush in five sprints, and a sixth sprint will test the game with learners. The following list presents the sprints.
+
+- **Sprint 1 – Setup and Planning:** The researcher set up the Godot project for portrait phones, the Android export, the testing tool, the art style, and the font.
+- **Sprint 2 – Screens and Fact Episodes:** The researcher built every screen from the Start-up Menu to the Level End screen, the four fact episodes with their levels, the rules for the wrong answer choices, and the pause when the game leaves the screen.
+- **Sprint 3 – Look and Sound:** The researcher improved the Main Menu and added the music, the sound effects, the backgrounds, and the two buddies, Ana and Migo.
+- **Sprint 4 – Profile, Trophies, and Records:** The researcher added the Welcome and Profile screens, the Trophies pages, My Records, and the picture lessons of How to Play.
+- **Sprint 5 – Revisions:** The researcher added the Division Words episode, the vinculum, the Words trophies, the worked solution after a missed item, and the Pause button.
+- **Sprint 6 – Testing and Tryout:** One Grade 4 section will play the game, and the learners will answer a survey. The researcher will then make the changes that the tryout shows are needed.
