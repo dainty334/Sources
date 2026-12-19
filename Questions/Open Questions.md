@@ -151,4 +151,5 @@ Choices: [[D-041 Chapter IV Method and Layout]] · Sample: [[Chapter IV - Sample
 5. **Costs** for the cost and benefit analysis (for example, Clip Studio Paint, devices, printing).
 6. **Test plan survey:** use a survey like the sample's, or one the adviser gives.
 7. **Risk estimates:** the probabilities in the Risk Assessment table (Table 18 in [[Chapter IV - Draft]]) are the draft's estimates of 5% to 15%; confirm or change them, and the impact of each risk.
+8. **Editing software in Chapter III:** Chapter III says Piskel and Clip Studio Paint will draw the sprites and characters, but the game's art is drawn by the GDScript tool `tools/build_art.gd`; Piskel and Clip Studio Paint can only edit the PNG sprite sheets. Chapter IV's Development section states this. Decide whether Chapter III changes to match.
 
