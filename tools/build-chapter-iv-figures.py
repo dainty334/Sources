@@ -237,6 +237,15 @@ class Uml(Fig):
             top += hh
         return y - total / 2, y + total / 2  # top and bottom, for connecting lines
 
+    def entity(self, x, y, w, name, attrs, size=10.5):
+        """Entity box for the entity relationship diagram: the name on top, its attributes below."""
+        line_h = size * 1.32
+        head, body = line_h + 8, len(attrs) * line_h + 8
+        top = y - (head + body) / 2
+        self.shapes.append(('class', x, top + head / 2, w, head, (name, True, size)))
+        self.shapes.append(('class', x, top + head + body / 2, w, body, ('\n'.join(attrs), False, size)))
+        return top, top + head + body  # top and bottom, for connecting lines
+
     def save(self):
         super().save()  # boxes, lines and text first (written again below with the UML shapes on top)
         im = Image.open(os.path.join(OUT, self.name + '.png'))
@@ -607,3 +616,32 @@ activity('chapter-iv-img11-activity-words-level', 580, 745, {
     ('dp', 'right', 'nx', 'left', [], 'Yes', (315, 580)), ('dp', 'bottom', 'res', 'top', [], 'No', (298, 622)),
     ('nx', 'bottom', 'res', 'right', [(470, 655)], None, None), ('res', 'bottom', 'e', 'top', [], None, None),
 ])
+
+
+# Figure 20: the saved data in user://save.cfg and how its parts connect (Design, Data Design).
+er = Uml('chapter-iv-img12-entity-relationship', 950, 490)
+_, sb = er.entity(475, 45, 210, 'Save File (save.cfg)', ['version = 6'])
+kids = [(100, 'Profile', ['nickname', 'buddy', 'featured'], '1'),
+        (288, 'Settings', ['music, sfx, vibration', 'vinculum, solution'], '1'),
+        (475, 'Records', ['levels_played', 'correct_total', 'best_streak', 'seconds_played', 'failed_levels',
+                          'comebacks', 'days_played, last_day', 'run_streak', 'best_run_streak'], '1'),
+        (662, 'Level Best', ['level key (e1_easy_l3)', 'stars', 'score', 'time'], '0..60'),
+        (850, 'Words Best', ['difficulty key (easy)', 'most right (0 to 5)'], '0..3')]
+bus = sb + 35
+er.line([(475, sb), (475, bus)], width=0.7)
+er.line([(100, bus), (850, bus)], width=0.7)
+er.label('1', 485, sb + 12, size=10, anchor='lm')
+row = 245
+for x, name, attrs, many in kids:
+    top, bottom = er.entity(x, row, 172, name, attrs)
+    if x != 475:
+        er.line([(x, bus), (x, top)], width=0.7)
+    er.label(many, x + 8, top - 10, size=10, anchor='lm')
+    if name == 'Records':
+        rb = bottom
+er.line([(475, bus), (475, row - 80)], width=0.7)
+tt, _ = er.entity(475, 425, 210, 'Trophy Earned', ['trophy id (first_star)', 'date earned'])
+er.line([(475, rb), (475, tt)], width=0.7)
+er.label('1', 485, rb + 12, size=10, anchor='lm')
+er.label('0..29', 485, tt - 10, size=10, anchor='lm')
+er.save()
