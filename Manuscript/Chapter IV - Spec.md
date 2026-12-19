@@ -87,7 +87,7 @@ Each ticket is one piece of the draft, written in its own session from this spec
 | T4 Requirements modeling tables | 12 | T2 (drafted 2026-12-19: Tables 2–17) |
 | T5 Object modeling diagrams | 13–16 | T2 (drafted 2026-12-19: Figures 12–19) |
 | T6 Risk assessment | 17 | – (drafted 2026-12-20: Table 18; estimates in open item 7) |
-| T7 Design: forms, reports, data design, architecture | 18–21 | T4 |
+| T7 Design: forms, reports, data design, architecture | 18–21 | T4 (drafted 2026-12-20: Figures 20–40, Table 19) |
 | T8 Development and deployment | 22–24 | T5 |
 | T9 Testing | 26, 27 | – |
 | T10 Environment | 2–4 | Open Questions items 1–3 |

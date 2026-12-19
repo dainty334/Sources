@@ -9,6 +9,13 @@ tags: [divirush, log]
 
 Newest entry first. Each entry records what was done, what was decided, and what is still open.
 
+## 2026-12-20 — Chapter IV ticket T7: design
+
+- Added Design to [[Chapter IV - Draft]] after Risk Assessment: 15 forms (Figures 20 to 34) and 5 reports (Figures 35 to 39) as screenshots from the game's `docs/screenshots` of 17 Dec 2026, each with a short explanation checked against the screen.
+- Data Design has an entity relationship diagram of `user://save.cfg` (Figure 40) and a data dictionary of its sections and keys (Table 19), taken from `save_store.gd`, `records.gd` and `profile.gd`.
+- System Architecture states that no network model or topology applies, because the game is offline and asks for no internet permission, and describes its security: private app storage, no accounts, and only a nickname.
+- The screenshots are copied into `attachments/` as `chapter-iv-screen01` to `chapter-iv-screen20`; they must be taken again if the screens change.
+
 ## 2026-12-20 — Chapter IV ticket T6: risk assessment
 
 - Added Risk Assessment/Analysis to [[Chapter IV - Draft]] after Object Modeling: Table 18 lists ten risks with their category, probability, impact and RMMM, in the sample's layout and legend.
