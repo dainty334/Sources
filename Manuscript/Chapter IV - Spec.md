@@ -85,7 +85,7 @@ Each ticket is one piece of the draft, written in its own session from this spec
 | T2 Fishbone and functional decomposition | 5, 6 | – (drafted 2026-12-19) |
 | T3 Technical feasibility | 7, 8 | – (drafted 2026-12-19) |
 | T4 Requirements modeling tables | 12 | T2 (drafted 2026-12-19: Tables 2–17) |
-| T5 Object modeling diagrams | 13–16 | T2 |
+| T5 Object modeling diagrams | 13–16 | T2 (drafted 2026-12-19: Figures 12–19) |
 | T6 Risk assessment | 17 | – |
 | T7 Design: forms, reports, data design, architecture | 18–21 | T4 |
 | T8 Development and deployment | 22–24 | T5 |

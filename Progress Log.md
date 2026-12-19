@@ -9,6 +9,12 @@ tags: [divirush, log]
 
 Newest entry first. Each entry records what was done, what was decided, and what is still open.
 
+## 2026-12-19 — Chapter IV ticket T5: object modeling
+
+- Added Object Modeling to [[Chapter IV - Draft]] after Requirements Modeling: a use case diagram (Figure 12), a class diagram of the game's main GDScript classes (Figure 13), sequence diagrams of starting the game, a fact level and a Words level (Figures 14 to 16), and activity diagrams of the whole game, a fact level and a Words level (Figures 17 to 19).
+- Every class, function and message was taken from the game's scripts; Scoring and WrongAnswers are left out of the class diagram, and the Paused card is left out of the activity diagrams.
+- `tools/build-chapter-iv-figures.py` now draws the UML shapes and writes each figure as a `.png` and an editable `.drawio`.
+
 ## 2026-12-19 — Chapter IV ticket T4: requirements modeling
 
 - Added Requirements Modeling to [[Chapter IV - Draft]]: one input, process, output, performance and controls table for each of 16 screens and cards (Tables 2 to 17), in the order of the functional decomposition diagram.
