@@ -9,6 +9,13 @@ tags: [divirush, log]
 
 Newest entry first. Each entry records what was done, what was decided, and what is still open.
 
+## 2026-12-19 — Chapter IV ticket T1: opening and Agile
+
+- Started [[Chapter IV - Draft]] with the chapter opening, the Agile method, the five steps of each sprint, and the six sprints from the game's git history (Sprint 6, the tryout, uses "will").
+- Added [[Chapter IV - References]] with the Agile Manifesto (Beck et al., 2001) and the Scrum Guide (Schwaber & Sutherland, 2020); both pages were opened on 2026-12-19.
+- Drew Figure 9, the Agile sprint cycle, with the new `tools/build-chapter-iv-figures.py` (`.png` and `.drawio`). Figure numbers continue from Chapter III and are final only when the manuscript is assembled.
+- For the researcher to check: the sprint names and the description of the five steps.
+
 ## 2026-12-19 — Chapter IV sample and choices
 
 - Saved the researcher's sample Chapter IV (another capstone, 42 pages) word for word as [[Chapter IV - Sample]], with its Word file beside it in `Guidelines/`.
