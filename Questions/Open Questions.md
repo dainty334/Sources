@@ -142,7 +142,7 @@ Drafts: [[Chapter 1 - Introduction (Revised Draft 2026-12-18)]] · [[Chapter II 
 
 ## Chapter IV – 2026-12-19
 
-Choices: [[D-041 Chapter IV Method and Layout]] · Sample: [[Chapter IV - Sample]]
+Choices: [[D-041 Chapter IV Method and Layout]] · Sample: [[Chapter IV - Sample]] · Plan: [[Chapter IV - Spec]]
 
 1. **Total Grade 4 learners** at Baluan Elementary School (for the population of the study).
 2. **Which Grade 4 section** will play, and why that section.

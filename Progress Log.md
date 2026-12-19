@@ -13,6 +13,7 @@ Newest entry first. Each entry records what was done, what was decided, and what
 
 - Saved the researcher's sample Chapter IV (another capstone, 42 pages) word for word as [[Chapter IV - Sample]], with its Word file beside it in `Guidelines/`.
 - Settled [[D-041 Chapter IV Method and Layout]]: Agile, object modeling, and the full BSIT outline in the sample's style. One whole Grade 4 section of at least 40 learners will play; the survey count will be the actual number recorded.
+- Wrote [[Chapter IV - Spec]]: 27 sections in outline order, 20 ready to write from the game and 7 waiting for the researcher's facts, the 6 sprints from the game's git history, and 13 tickets.
 - Still open: the total Grade 4 learners, which section, the school profile and organizational chart, the Gantt chart dates, the costs, and the test plan survey.
 
 ## 2026-12-19 — Full check of Chapter III
