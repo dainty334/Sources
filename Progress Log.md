@@ -9,6 +9,12 @@ tags: [divirush, log]
 
 Newest entry first. Each entry records what was done, what was decided, and what is still open.
 
+## 2026-12-19 — Chapter IV sample and choices
+
+- Saved the researcher's sample Chapter IV (another capstone, 42 pages) word for word as [[Chapter IV - Sample]], with its Word file beside it in `Guidelines/`.
+- Settled [[D-041 Chapter IV Method and Layout]]: Agile, object modeling, and the full BSIT outline in the sample's style. One whole Grade 4 section of at least 40 learners will play; the survey count will be the actual number recorded.
+- Still open: the total Grade 4 learners, which section, the school profile and organizational chart, the Gantt chart dates, the costs, and the test plan survey.
+
 ## 2026-12-19 — Full check of Chapter III
 
 - Checked [[Chapter III - Draft]] against the game code, [[Game Spec]], [[Chapter III - Portable Rules and Creation Guide]] and [[Chapter III - References]]. The versions, renderer, export architectures, rules, structure and all 14 citations match.
