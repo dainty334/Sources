@@ -9,6 +9,12 @@ tags: [divirush, log]
 
 Newest entry first. Each entry records what was done, what was decided, and what is still open.
 
+## 2026-12-20 — Chapter IV ticket T6: risk assessment
+
+- Added Risk Assessment/Analysis to [[Chapter IV - Draft]] after Object Modeling: Table 18 lists ten risks with their category, probability, impact and RMMM, in the sample's layout and legend.
+- The risks come from the game's behaviour: the save file in the app's private folder, the pause and save when the app leaves the screen, no internet permission, the 65 MB APK and the Android 7.0 floor, the item tests, and one profile per phone.
+- The probabilities are estimates; [[Open Questions]] item 7 asks the researcher to confirm them.
+
 ## 2026-12-19 — Chapter IV ticket T5: object modeling
 
 - Added Object Modeling to [[Chapter IV - Draft]] after Requirements Modeling: a use case diagram (Figure 12), a class diagram of the game's main GDScript classes (Figure 13), sequence diagrams of starting the game, a fact level and a Words level (Figures 14 to 16), and activity diagrams of the whole game, a fact level and a Words level (Figures 17 to 19).
