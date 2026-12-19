@@ -9,6 +9,12 @@ tags: [divirush, log]
 
 Newest entry first. Each entry records what was done, what was decided, and what is still open.
 
+## 2026-12-19 — Chapter IV ticket T4: requirements modeling
+
+- Added Requirements Modeling to [[Chapter IV - Draft]]: one input, process, output, performance and controls table for each of 16 screens and cards (Tables 2 to 17), in the order of the functional decomposition diagram.
+- Each row was taken from [[Game Spec]] and checked against the screen scripts in the game (for example the locked-episode hints, the Settings Done button, the trophy page swipe and the Level Select labels).
+- In the draft, Requirements Modeling sits after Technical Feasibility; Schedule and Economic Feasibility (ticket T11) go between them when their facts arrive.
+
 ## 2026-12-19 — Chapter IV ticket T3: technical feasibility
 
 - Added Technical Feasibility to [[Chapter IV - Draft]]: Compatibility Checking with Table 1 (development computer and target devices, from Chapter III) and Relevance of the Technologies.
