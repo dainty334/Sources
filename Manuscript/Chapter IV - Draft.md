@@ -90,3 +90,12 @@ The target devices were checked against the game file. The APK contains versions
 
 These checks show that the game can be built and that its file fits the targets. They do not show how the game runs on the learners' phones and tablets. The game will be checked on the devices of the learners during the tryout in Sprint 6.
 
+#### Relevance of the Technologies
+
+This section explains why the selected technologies suit DiviRush and its users. Each technology answers a need of the learners or of the project.
+
+Android was chosen because the learners will play at home on phones and tablets. In the survey reported in Chapter I, 27 of 33 parents said that their child has a smartphone, tablet, or computer for learning. The survey did not ask which of these devices run Android, so the tryout will show how many learners can use the game at home.
+
+Godot Engine was chosen because it makes two-dimensional games and exports them to Android (Godot Engine, n.d.-d). Its Compatibility renderer suits low-end devices (Godot Engine, n.d.-e), which matters because the targets are low-cost phones with 2 GB of RAM. GDScript was chosen because it is the language built for Godot, so the rules and screens are written in one language (Godot Engine, n.d.-c).
+
+The game works offline. It needs no internet connection, account, or server, so learners can play it at home without mobile data. Its saved data stays in one file on the device, as Chapter III explains.
