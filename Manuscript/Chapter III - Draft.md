@@ -24,7 +24,7 @@ DiviRush will respond to this difficulty with short and timed practice on an And
 
 The proposed game will also have clear limits. It will be for one player, and it will have no user accounts, website, or teacher dashboard. It will cover basic division facts only, and it will not replace classroom lessons. Its scores and records will describe gameplay, not the learner's achievement in Mathematics.
 
-The game will have five main components. The screens will show the menus, items, and results and will receive the learner's taps. The item bank will hold the division items of the four fact episodes and the questions of the Division Words episode. The game rules will control the timer, points, stars, trophies, and the opening of levels. The audio component will play the music and sound effects. The save component will keep the learner's profile, settings, and progress on the device.
+The game will have five main components. The screens will show the menus, items, and results and will receive the learner's taps. The item bank will hold the division items of the four fact episodes. The questions of the Division Words episode will be part of the game rules. The game rules will control the timer, points, stars, trophies, and the opening of levels. The audio component will play the music and sound effects. The save component will keep the learner's profile, settings, and progress on the device.
 
 ## Details of the Technologies to Be Used
 
@@ -59,9 +59,9 @@ This section explains the selected software and the role of each tool. The tools
 
 This section explains the tools that will be used to program, test, and build DiviRush. Each tool has one main role in the project.
 
-Godot Engine 4.7 will be the game engine. It will be used to build the screens, connect them to the game rules, and export the game to Android. It supports two-dimensional games and Android export (Godot Engine, n.d.-d). The project will use its Compatibility renderer, which suits low-end devices (Godot Engine, n.d.-e). The item bank will use Godot resources, which are containers for data (Godot Engine, n.d.-f). This design will allow new division items to be added without changing the code.
+Godot Engine 4.7 will be the game engine. It will be used to build the screens, connect them to the game rules, and export the game to Android. It supports two-dimensional games and Android export (Godot Engine, n.d.-d). The project will use its Compatibility renderer, which suits low-end devices (Godot Engine, n.d.-e). The item bank will use Godot resources, which are containers for data (Godot Engine, n.d.-f). This design will allow new division items to be added without changing the code. Only the division items will use these resources.
 
-GDScript will be the programming language. It will be used to write the rules for the timer, answers, points, stars, trophies, and saved data. It is a language built for Godot (Godot Engine, n.d.-c). Its output will be the script files of the game.
+GDScript will be the programming language. It will be used to write the rules for the timer, answers, points, stars, trophies, and saved data. It will also hold the 15 questions of the Division Words episode, so changing these questions will mean changing the code. It is a language built for Godot (Godot Engine, n.d.-c). Its output will be the script files of the game.
 
 Visual Studio Code will be the code editor. It will be used to write and edit the GDScript files. It is a source code editor (Microsoft, 2026).
 
