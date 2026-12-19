@@ -615,3 +615,40 @@ This section presents the deployment diagram of DiviRush. A deployment diagram s
 *Figure 41. Deployment Diagram of DiviRush*
 
 On the development computer, Godot Engine 4.7.2 holds the DiviRush project, GUT runs its tests, and OpenJDK 17 and the Android SDK export the project as a signed APK file of about 65 MB. The APK is installed on an Android phone or tablet with Android 7.0 or later. There the game runs as the app com.divirush.game, version 0.1.0, on the Godot runtime with the Compatibility renderer. The app uses the touchscreen, the speaker, and the vibration of the device, and it keeps its save file, `user://save.cfg`, in its own private folder.
+
+## Testing
+
+This section presents the testing of DiviRush. The game was tested with Godot Unit Test (GUT) 9.7.1, a testing tool whose tests are written in GDScript (bitwes, n.d.). The tests are kept in 31 files in the `tests/unit/` folder of the project and run on the development computer without opening a window. On 20 December 2026, all 268 tests passed, with 13,533 checks. These tests check the rules and the screens of the game; how the game runs on the learners' phones will be checked during the tryout in Sprint 6.
+
+### Unit Testing
+
+This section presents the unit testing of DiviRush. A unit test checks one part of the program alone, such as the points of one answer or the stars of one level. Table 21 presents the six groups of unit tests, which check the rules of the game apart from its screens.
+
+*Table 21. Unit Test Groups*
+
+| Group | Test files | Tests | What the tests check |
+| --- | --- | --- | --- |
+| Item banks | 6 | 48 | Each fact episode has 5 levels of 10 items, every item has a right answer, and the wrong answers of Easy, Medium, and Hard follow their rules, including the missing-number items of Episode 5 |
+| Level rules | 3 | 26 | The answers, time-outs, points, and streak of one play of a level, and the stars: 8 of 10 correct earns 1 star, 9 earns 2, 10 earns 3, and fewer than 8 does not pass |
+| Progress and saving | 3 | 25 | The opening of the next level, difficulty, and episode, the keeping of the bests, the nickname and buddy rules, and the saving of the data so that it is still there after the game is closed |
+| Trophies and records | 2 | 26 | The goals of the 29 trophies, the day each is earned, the featured trophy, and the counts of the records |
+| Words levels | 1 | 18 | The 15 questions of Episode 1, the pass mark of 4 of 5 right, the opening of the next Words level and of Episode 2, and the saving of the best result |
+| Worked solutions | 1 | 10 | The steps on the "How to solve it" card for each kind of item |
+| Total | 16 | 153 | |
+
+### Integration Testing
+
+This section presents the integration testing of DiviRush. An integration test checks that parts of the program work together, such as a screen with the rules behind it or a whole episode with its item bank. Table 22 presents the five groups of integration tests.
+
+*Table 22. Integration Test Groups*
+
+| Group | Test files | Tests | What the tests check |
+| --- | --- | --- | --- |
+| Run-through of the game | 1 | 3 | Every level of every episode is played on every difficulty with the real item banks: every item offers the right bubbles, a perfect play passes each level, and passing the levels in order opens all of them |
+| Play and Words screens | 5 | 42 | The Paused card, which keeps the time left and opens when the app leaves the screen or Android Back is pressed, the Words screen and its result, the item card with and without the vinculum, the text on the cards and bubbles, and the colours of the timer bar |
+| Menus and profile screens | 5 | 44 | The Main Menu and its profile pill, the Welcome and Profile screens and the first-start path, the "Leave DiviRush?" card, the eight How to Play lessons, and the talking buddies |
+| Trophies and Records screens | 1 | 12 | The Trophies and Records tabs, the pages of trophies, and the trophy card |
+| Look and sound | 3 | 14 | The sky of each area and episode, the music tracks, and the sound effects |
+| Total | 15 | 115 | |
+
+Together, the unit and integration tests make up the 268 tests of the game.
