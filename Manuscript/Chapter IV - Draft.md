@@ -99,3 +99,104 @@ Android was chosen because the learners will play at home on phones and tablets.
 Godot Engine was chosen because it makes two-dimensional games and exports them to Android (Godot Engine, n.d.-d). Its Compatibility renderer suits low-end devices (Godot Engine, n.d.-e), which matters because the targets are low-cost phones with 2 GB of RAM. GDScript was chosen because it is the language built for Godot, so the rules and screens are written in one language (Godot Engine, n.d.-c).
 
 The game works offline. It needs no internet connection, account, or server, so learners can play it at home without mobile data. Its saved data stays in one file on the device, as Chapter III explains.
+
+### Requirements Modeling
+
+This section presents the requirements of each screen of DiviRush. Each table lists five parts of one screen: the input is what the learner gives, the process is what the game does with it, the output is what the learner sees or hears, the performance is what the screen must do correctly, and the controls are the ways the learner acts on the screen. The screens follow the order of the functional decomposition diagram in Figure 11.
+
+Table 2 presents the Start-up Menu, the first screen when the game opens.
+
+*Table 2. Start-up Menu*
+
+| Part | Description |
+| --- | --- |
+| Input | A tap anywhere on the screen, or the Android Back button |
+| Process | Loads the saved data and checks whether a nickname is saved |
+| Output | The DiviRush title and the "Tap to Start" prompt; then the Main Menu, or the Welcome screen for a new learner |
+| Performance | Opens the Welcome screen only when no nickname is saved |
+| Controls | Tap; Android Back opens the "Leave DiviRush?" card |
+
+Table 3 presents the Welcome screen, which a new learner sees once.
+
+*Table 3. Welcome Screen*
+
+| Part | Description |
+| --- | --- |
+| Input | A nickname and a choice of buddy: Ana, Migo, or both |
+| Process | Checks that the nickname has 1 to 12 letters, numbers, or spaces, then saves the profile |
+| Output | Ana and Migo saying hello, the nickname box with the tip "Use a nickname, not your full name.", and the buddy choices; then the How to Play lessons |
+| Performance | Keeps the Next button off until a valid nickname is typed; never asks for the learner's full name or gender |
+| Controls | Tap; on-screen keyboard |
+
+Table 4 presents the Main Menu, which leads to every part of the game.
+
+*Table 4. Main Menu*
+
+| Part | Description |
+| --- | --- |
+| Input | A tap on the Profile pill, the buddy, the Play button, or a button of the bottom bar |
+| Process | Opens the chosen screen; picks the buddy's next line from the learner's progress |
+| Output | The Profile pill, the talking buddy, the Play button, and the bottom bar with How to Play, Trophies, Settings, and Exit |
+| Performance | Shows the buddy that the learner chose; each button opens its own screen |
+| Controls | Tap |
+
+Table 5 presents the Profile screen.
+
+*Table 5. Profile Screen*
+
+| Part | Description |
+| --- | --- |
+| Input | A new nickname, a new buddy, or a featured trophy |
+| Process | Checks the new nickname and saves the changes when the learner taps Save |
+| Output | The buddy's face, the nickname, the counts of stars, trophies, and levels passed, and the featured trophy |
+| Performance | Saves nothing when the learner taps Cancel; offers only trophies that are already earned |
+| Controls | Tap; on-screen keyboard |
+
+Table 6 presents How to Play.
+
+*Table 6. How to Play*
+
+| Part | Description |
+| --- | --- |
+| Input | A tap on the arrows to turn the lessons, and a tap on an answer in the last lesson |
+| Process | Shows one lesson at a time; checks the answer of the "Try it!" item |
+| Output | Eight picture lessons taught by the buddy, numbered 1 of 8 to 8 of 8, ending with one practice item, 12 ÷ 3 |
+| Performance | The practice item has no timer, can be tried until it is right, and is never saved |
+| Controls | Tap |
+
+Table 7 presents the Trophies screen.
+
+*Table 7. Trophies Screen*
+
+| Part | Description |
+| --- | --- |
+| Input | A tap on the Trophies or Records tab, or on a trophy |
+| Process | Reads the earned trophies and the game records from the saved data |
+| Output | The 29 trophies, grey until earned; the card of a tapped trophy with its goal and the day it was earned, or how far along the learner is; the records of stars, levels, correct answers, best streak, and time played |
+| Performance | Shows records of gameplay only, not grades |
+| Controls | Tap; swipe to turn the trophy pages |
+
+Table 8 presents the Settings screen.
+
+*Table 8. Settings Screen*
+
+| Part | Description |
+| --- | --- |
+| Input | A tap on a switch |
+| Process | Turns the chosen setting on or off and saves it |
+| Output | Five switches: Music, Sound effects, Vibration, Vinculum, and Show solution |
+| Performance | Each tap is saved at once and is kept after the game closes; Vinculum and Show solution are on for a new learner |
+| Controls | Tap; Done returns to the Main Menu |
+
+Table 9 presents the "Leave DiviRush?" card, which shows when the learner taps Exit.
+
+*Table 9. "Leave DiviRush?" Card*
+
+| Part | Description |
+| --- | --- |
+| Input | A tap on Stay or Exit |
+| Process | Stay closes the card; Exit saves the data and closes the game |
+| Output | The question "Leave DiviRush?", a green Stay button, and a pink Exit button |
+| Performance | The game never closes without asking first |
+| Controls | Tap; Android Back on the Start-up Menu opens the same card |
+
