@@ -139,3 +139,15 @@ Drafts: [[Chapter 1 - Introduction (Revised Draft 2026-12-18)]] · [[Chapter II 
 **Settled on 2026-12-19:** question 2 above, and Chapter III question 5 of 2026-12-08. Chapter I objective 3 now names the 29 trophies ([[Chapter 1 - Introduction (Revised Draft 2026-12-19)]]).
 
 **Added on 2026-12-19:** for question 4 above, also show the adviser the new Chapter II sentence on trophies in [[Chapter II Draft 2026-12-19]]. It compares the trophies with the badges that Plass et al. (2015) described.
+
+## Chapter IV – 2026-12-19
+
+Choices: [[D-041 Chapter IV Method and Layout]] · Sample: [[Chapter IV - Sample]]
+
+1. **Total Grade 4 learners** at Baluan Elementary School (for the population of the study).
+2. **Which Grade 4 section** will play, and why that section.
+3. **School profile and organizational chart.**
+4. **Schedule dates** for the Gantt chart, by sprint.
+5. **Costs** for the cost and benefit analysis (for example, Clip Studio Paint, devices, printing).
+6. **Test plan survey:** use a survey like the sample's, or one the adviser gives.
+
